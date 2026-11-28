@@ -1252,6 +1252,21 @@
       "text": "（啊啊，好想幫忙啊……）"
     },
     {
+      "supportCardId": "s_card-2-0085",
+      "number": 1,
+      "text": "抱歉來晚了！\n退到我們身後！"
+    },
+    {
+      "supportCardId": "s_card-2-0085",
+      "number": 2,
+      "text": "既然我們來了，\n就不用擔心啦！"
+    },
+    {
+      "supportCardId": "s_card-2-0085",
+      "number": 3,
+      "text": "沒錯！\n怪人就由我們來打倒！"
+    },
+    {
       "supportCardId": "s_card-3-0000",
       "number": 1,
       "text": "來，給你吃一口！"
@@ -2995,6 +3010,36 @@
       "supportCardId": "s_card-3-0115",
       "number": 3,
       "text": "垃圾食品的魅力，\n我好像稍微理解一點了哇。"
+    },
+    {
+      "supportCardId": "s_card-3-0116",
+      "number": 1,
+      "text": "燕，準備好了嗎？"
+    },
+    {
+      "supportCardId": "s_card-3-0116",
+      "number": 2,
+      "text": "嗯。可別拖我後腿啊。"
+    },
+    {
+      "supportCardId": "s_card-3-0116",
+      "number": 3,
+      "text": "你才是。\n那麼——遊戲開始。"
+    },
+    {
+      "supportCardId": "s_card-3-0117",
+      "number": 1,
+      "text": "請品嚐我親手製作的超級營養食品，\n初星燒！"
+    },
+    {
+      "supportCardId": "s_card-3-0117",
+      "number": 2,
+      "text": "這可不是普通的大阪燒……\n你究竟用了什麼食材！？"
+    },
+    {
+      "supportCardId": "s_card-3-0117",
+      "number": 3,
+      "text": "哼哼，吃了就知道啦！"
     },
     {
       "supportCardId": "s_card-3-0122",

@@ -31,11 +31,11 @@
     },
     {
       "id": "card.sort.research_event_consumption_item_bonus",
-      "description": "亞紗裡老師的培育研討會 活動獎勵"
+      "description": "活動獎勵"
     },
     {
       "id": "card.sort.story_event_point_bonus",
-      "description": "冰渡香名江Episode0 活動獎勵"
+      "description": "活動獎勵"
     },
     {
       "id": "common.story_event_point",
@@ -376,6 +376,18 @@
     {
       "id": "startup.gasha_point_expire_sheet.bottom_message",
       "description": "可獲得該兌換Pt的扭蛋"
+    },
+    {
+      "id": "story_event.story_reward",
+      "description": "劇情活動交流"
+    },
+    {
+      "id": "story_event.unit_story.unlock_item.complete_prefix_label",
+      "description": "已獲得全部交流解鎖書籤"
+    },
+    {
+      "id": "story_event.unit_story.unlock_item.prefix_label",
+      "description": "獲得交流解鎖書籤還差"
     },
     {
       "id": "story.idol.others.birthday",

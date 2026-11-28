@@ -510,6 +510,12 @@
       "acquisitionRouteDescription": ""
     },
     {
+      "id": "item-gashaticket-new-wednesday-26-1202-1",
+      "name": "學馬星期三扭蛋票據",
+      "description": "可以在學馬星期三扭蛋中使用的票據",
+      "acquisitionRouteDescription": ""
+    },
+    {
       "id": "item-gashaticket-ssr-fix_1",
       "name": "SSR必得扭蛋票據",
       "description": "可以在SSR必得扭蛋中使用的票據",
@@ -1050,6 +1056,12 @@
       "acquisitionRouteDescription": "活動「最後的文化祭」、培育"
     },
     {
+      "id": "item-medal-unit-event-001",
+      "name": "乖離轟鳴的名作海報",
+      "description": "可以在活動兌換所中兌換各式報酬的道具",
+      "acquisitionRouteDescription": "培育等方式"
+    },
+    {
       "id": "item-memory_exchange-class1",
       "name": "感性硬幣",
       "description": "可以在感性扭蛋中使用的硬幣",
@@ -1152,6 +1164,12 @@
       "acquisitionRouteDescription": "扭蛋等方式"
     },
     {
+      "id": "item-piece-idol_amao-3-023",
+      "name": "[Unbalance]有村麻央的碎片",
+      "description": "可以在培育用偶像的才能開花以及解鎖中使用的道具",
+      "acquisitionRouteDescription": "扭蛋等方式"
+    },
+    {
       "id": "item-piece-idol_atbm-1-000",
       "name": "[學園生活]雨夜燕的碎片",
       "description": "可以在培育用偶像的才能開花以及解鎖中使用的道具",
@@ -1184,6 +1202,12 @@
     {
       "id": "item-piece-idol_atbm-3-018",
       "name": "[互噬]雨夜燕的碎片",
+      "description": "可以在培育用偶像的才能開花以及解鎖中使用的道具",
+      "acquisitionRouteDescription": "扭蛋等方式"
+    },
+    {
+      "id": "item-piece-idol_atbm-3-020",
+      "name": "[Unbalance]雨夜燕的碎片",
       "description": "可以在培育用偶像的才能開花以及解鎖中使用的道具",
       "acquisitionRouteDescription": "扭蛋等方式"
     },
@@ -2356,6 +2380,12 @@
       "name": "支援之證",
       "description": "可以在兌換所中使用的道具",
       "acquisitionRouteDescription": "支援卡變換等方式"
+    },
+    {
+      "id": "item-ticket-unit-event-001",
+      "name": "交流解鎖書籤",
+      "description": "解鎖多線劇情的活動交流的道具",
+      "acquisitionRouteDescription": "多線劇情活動"
     }
   ]
 }

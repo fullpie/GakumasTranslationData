@@ -13784,6 +13784,21 @@
       "produceEventHintProduceConditionDescriptions": []
     },
     {
+      "id": "p_story-i_card-amao-3-023-01",
+      "title": "Unbalance 第1話",
+      "produceEventHintProduceConditionDescriptions": []
+    },
+    {
+      "id": "p_story-i_card-amao-3-023-02",
+      "title": "Unbalance 第2話",
+      "produceEventHintProduceConditionDescriptions": []
+    },
+    {
+      "id": "p_story-i_card-amao-3-023-03",
+      "title": "Unbalance 第3話",
+      "produceEventHintProduceConditionDescriptions": []
+    },
+    {
       "id": "p_story-i_card-atbm-3-000-01",
       "title": "用理論武裝 第1話",
       "produceEventHintProduceConditionDescriptions": []
@@ -13841,6 +13856,21 @@
     {
       "id": "p_story-i_card-atbm-3-018-03",
       "title": "互噬 第3話",
+      "produceEventHintProduceConditionDescriptions": []
+    },
+    {
+      "id": "p_story-i_card-atbm-3-020-01",
+      "title": "Unbalance 第1話",
+      "produceEventHintProduceConditionDescriptions": []
+    },
+    {
+      "id": "p_story-i_card-atbm-3-020-02",
+      "title": "Unbalance 第2話",
+      "produceEventHintProduceConditionDescriptions": []
+    },
+    {
+      "id": "p_story-i_card-atbm-3-020-03",
+      "title": "Unbalance 第3話",
       "produceEventHintProduceConditionDescriptions": []
     },
     {
@@ -16474,6 +16504,16 @@
       "produceEventHintProduceConditionDescriptions": []
     },
     {
+      "id": "p_story-s_card-2-0085-01",
+      "title": "我們是英雄！",
+      "produceEventHintProduceConditionDescriptions": []
+    },
+    {
+      "id": "p_story-s_card-2-0085-02",
+      "title": "必殺組合技！",
+      "produceEventHintProduceConditionDescriptions": []
+    },
+    {
       "id": "p_story-s_card-3-0000-01",
       "title": "『朋友』午餐",
       "produceEventHintProduceConditionDescriptions": []
@@ -18211,6 +18251,36 @@
     {
       "id": "p_story-s_card-3-0115-03",
       "title": "這裡是高階餐廳嗎？",
+      "produceEventHintProduceConditionDescriptions": []
+    },
+    {
+      "id": "p_story-s_card-3-0116-01",
+      "title": "偶爾也作為搭檔",
+      "produceEventHintProduceConditionDescriptions": []
+    },
+    {
+      "id": "p_story-s_card-3-0116-02",
+      "title": "勝負才剛剛開始！",
+      "produceEventHintProduceConditionDescriptions": []
+    },
+    {
+      "id": "p_story-s_card-3-0116-03",
+      "title": "未曾謀面的玩家",
+      "produceEventHintProduceConditionDescriptions": []
+    },
+    {
+      "id": "p_story-s_card-3-0117-01",
+      "title": "新菜品大比拼！",
+      "produceEventHintProduceConditionDescriptions": []
+    },
+    {
+      "id": "p_story-s_card-3-0117-02",
+      "title": "為某人準備的菜品",
+      "produceEventHintProduceConditionDescriptions": []
+    },
+    {
+      "id": "p_story-s_card-3-0117-03",
+      "title": "偶爾也像個孩子一樣",
       "produceEventHintProduceConditionDescriptions": []
     },
     {

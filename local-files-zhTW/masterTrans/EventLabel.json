@@ -56,6 +56,10 @@
     {
       "eventType": "EventType_Trail",
       "name": "回憶裡的服裝"
+    },
+    {
+      "eventType": "EventType_StoryEventUnitStory",
+      "name": "多線劇情"
     }
   ]
 }

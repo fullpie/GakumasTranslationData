@@ -276,6 +276,36 @@
       "description": "【標】有村麻央的特訓階段提升至{threshold}級"
     },
     {
+      "id": "achieve-i_card-amao-3-023-01",
+      "name": "無法契合的自尊",
+      "description": "【Unbalance】有村麻央的培育中透過最終考試"
+    },
+    {
+      "id": "achieve-i_card-amao-3-023-02",
+      "name": "Unbalance",
+      "description": "【Unbalance】有村麻央的特訓階段提升至{threshold}級"
+    },
+    {
+      "id": "achieve-i_card-amao-3-023-03",
+      "name": "渴望綻放光芒之處就在這裡",
+      "description": "【Unbalance】有村麻央的培育中獲得{threshold}次A+以上的評價"
+    },
+    {
+      "id": "achieve-i_card-amao-3-023-04",
+      "name": "Unbalance +",
+      "description": "【Unbalance】有村麻央的特訓階段提升至{threshold}級"
+    },
+    {
+      "id": "achieve-i_card-amao-3-023-05",
+      "name": "Unbalance ++",
+      "description": "【Unbalance】有村麻央的特訓階段提升至{threshold}級"
+    },
+    {
+      "id": "achieve-i_card-amao-3-023-06",
+      "name": "Unbalance +++",
+      "description": "【Unbalance】有村麻央的特訓階段提升至{threshold}級"
+    },
+    {
       "id": "achieve-i_card-atbm-2-000-01",
       "name": "紫電一閃",
       "description": "【貫徹初志】雨夜燕的培育中透過最終考試"
@@ -424,6 +454,36 @@
       "id": "achieve-i_card-atbm-3-018-06",
       "name": "互噬 +++",
       "description": "【互噬】雨夜燕的特訓階段提升至{threshold}級"
+    },
+    {
+      "id": "achieve-i_card-atbm-3-020-01",
+      "name": "無法契合的邏輯",
+      "description": "【Unbalance】雨夜燕的培育中透過最終考試"
+    },
+    {
+      "id": "achieve-i_card-atbm-3-020-02",
+      "name": "Unbalance",
+      "description": "【Unbalance】有村麻央的特訓階段提升至{threshold}級"
+    },
+    {
+      "id": "achieve-i_card-atbm-3-020-03",
+      "name": "只要我們兩人在一起",
+      "description": "【Unbalance】有村麻央的培育中獲得{threshold}次A+以上的評價"
+    },
+    {
+      "id": "achieve-i_card-atbm-3-020-04",
+      "name": "Unbalance +",
+      "description": "【Unbalance】有村麻央的特訓階段提升至{threshold}級"
+    },
+    {
+      "id": "achieve-i_card-atbm-3-020-05",
+      "name": "Unbalance ++",
+      "description": "【Unbalance】有村麻央的特訓階段提升至{threshold}級"
+    },
+    {
+      "id": "achieve-i_card-atbm-3-020-06",
+      "name": "Unbalance +++",
+      "description": "【Unbalance】有村麻央的特訓階段提升至{threshold}級"
     },
     {
       "id": "achieve-i_card-fktn-2-000-04",
