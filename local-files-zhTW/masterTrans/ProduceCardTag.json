@@ -16,6 +16,10 @@
     {
       "id": "strike",
       "name": "訓練選單"
+    },
+    {
+      "id": "support-unique",
+      "name": "支援卡固有技能卡"
     }
   ]
 }

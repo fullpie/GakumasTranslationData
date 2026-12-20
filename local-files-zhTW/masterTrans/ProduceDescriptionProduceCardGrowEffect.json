@@ -165,25 +165,25 @@
     {
       "type": "ProduceCardGrowEffectType_StaminaConsumptionDownTurnAdd",
       "produceDescriptionLabelId": "Label_StaminaConsumptionDownTurnAdd",
-      "name": "消耗體力減少值增加",
+      "name": "消耗體力減少回合數增加",
       "produceCardCustomizeDescription": "消耗體力減少+"
     },
     {
       "type": "ProduceCardGrowEffectType_StaminaConsumptionDownTurnReduce",
       "produceDescriptionLabelId": "Label_StaminaConsumptionDownTurnReduce",
-      "name": "消耗體力減少值減少",
+      "name": "消耗體力減少回合數減少",
       "produceCardCustomizeDescription": "消耗體力減少-"
     },
     {
       "type": "ProduceCardGrowEffectType_StaminaConsumptionAddTurnAdd",
       "produceDescriptionLabelId": "Label_StaminaConsumptionAddTurnAdd",
-      "name": "消耗體力增加值減少",
+      "name": "消耗體力增加回合數增加",
       "produceCardCustomizeDescription": "消耗體力增加+"
     },
     {
       "type": "ProduceCardGrowEffectType_StaminaConsumptionAddTurnReduce",
       "produceDescriptionLabelId": "Label_StaminaConsumptionAddTurnReduce",
-      "name": "消耗體力增加值增加",
+      "name": "消耗體力增加回合數減少",
       "produceCardCustomizeDescription": "消耗體力增加-"
     },
     {
@@ -225,8 +225,8 @@
     {
       "type": "ProduceCardGrowEffectType_PlayMovePositionTypeChange",
       "produceDescriptionLabelId": "Label_PlayMovePositionTypeChange",
-      "name": "使用後變更移動到的地方",
-      "produceCardCustomizeDescription": "移動終點變更"
+      "name": "使用後變更移動終點",
+      "produceCardCustomizeDescription": "變更移動終點"
     },
     {
       "type": "ProduceCardGrowEffectType_InitialAdd",
@@ -316,13 +316,13 @@
       "type": "ProduceCardGrowEffectType_CostParameterBuffMultiplePerTurnAdd",
       "produceDescriptionLabelId": "Label_CostParameterBuffMultiplePerTurnAdd",
       "name": "絕好調花費值增加",
-      "produceCardCustomizeDescription": "絕好調消耗值+"
+      "produceCardCustomizeDescription": "絕好調花費值+"
     },
     {
       "type": "ProduceCardGrowEffectType_CostParameterBuffMultiplePerTurnReduce",
       "produceDescriptionLabelId": "Label_CostParameterBuffMultiplePerTurnReduce",
       "name": "絕好調花費值減少",
-      "produceCardCustomizeDescription": "絕好調消耗值-"
+      "produceCardCustomizeDescription": "絕好調花費值-"
     }
   ]
 }

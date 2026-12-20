@@ -284,7 +284,7 @@
       "texts": [
         "透過考試，爭取出演演唱會吧。\n想要出演演唱會，\n需要透過期中考試和最終考試。",
         "要透過考試，\n偶像的能力值非常重要。\n請為了透過考試而提升能力值吧。",
-        "每場考試都有審查標準。\n按照審查標準培養引數，\n會更容易透過考試。"
+        "每場考試都有審查標準。\n按照審查標準培養能力值，\n會更容易透過考試。"
       ]
     },
     {
@@ -561,7 +561,7 @@
       "texts": [
         "透過考試，爭取出演演唱會吧。\n想要出演演唱會，\n需要透過期中考試和最終考試。",
         "要透過考試，\n偶像的能力值非常重要。\n請為了透過考試而提升能力值吧。",
-        "每場考試都有審查標準。\n按照審查標準培養引數，\n會更容易透過考試。"
+        "每場考試都有審查標準。\n按照審查標準培養能力值，\n會更容易透過考試。"
       ]
     },
     {
@@ -738,7 +738,7 @@
       "step": 8,
       "subStep": 6,
       "texts": [
-        "{ExamEffectType.ExamParameterBuff}好調似乎是增加\n打分提升量的效果呢"
+        "{ExamEffectType.ExamParameterBuff}好調似乎是增加\n打分上升量的效果呢"
       ]
     },
     {
@@ -829,7 +829,7 @@
       "texts": [
         "透過考試，爭取出演演唱會吧。\n想要出演演唱會，\n需要透過期中考試和最終考試。",
         "要透過考試，\n偶像的能力值非常重要。\n請為了透過考試而提升能力值吧。",
-        "每場考試都有審查標準。\n按照審查標準培養引數，\n會更容易透過考試。"
+        "每場考試都有審查標準。\n按照審查標準培養能力值，\n會更容易透過考試。"
       ]
     },
     {
@@ -997,7 +997,7 @@
       "step": 8,
       "subStep": 5,
       "texts": [
-        "{ExamEffectType.ExamLessonBuff}集中似乎是增加\n打分提升量的效果呢"
+        "{ExamEffectType.ExamLessonBuff}集中似乎是增加\n打分上升量的效果呢"
       ]
     },
     {
@@ -1223,7 +1223,7 @@
       "step": 1,
       "subStep": 1,
       "texts": [
-        "可以製作只屬於自己的原創名片，並將名片圖片分享到SNS。不僅是個人資料，還可以自定義顯示擔當偶像、支援卡、照片等圖片。\n※DMM GAMES版無法使用SNS分享"
+        "可以製作只屬於自己的原創名片，並將名片圖片分享到SNS。不僅是個人資料，還可以自定義顯示擔當偶像、支援卡、照片等圖片。\n※DMM GAMES版不可使用SNS分享"
       ]
     },
     {
@@ -1328,7 +1328,7 @@
         "動態名片可以拍攝P演唱會影片，並將拍攝影片中的指定部分設定為名片\n影片可以在指定秒數內擷取後進行設定",
         "自定義名片可以進行各種編輯\n來製作只屬於自己的名片吧！\n操作方法可透過自定義名片左上角的圖示確認",
         "在自定義名片中，可以透過圖層視窗確認當前使用的內容\n圖層最多可以使用100個",
-        "分享到SNS後，其他製作人可以從SNS\n直接跳轉到你在學園偶像大師中的個人資料\n※DMM GAMES版無法使用"
+        "分享到SNS後，其他製作人可以從SNS\n直接跳轉到你在學園偶像大師中的個人資料\n※DMM GAMES版不可使用"
       ]
     },
     {
@@ -1871,6 +1871,97 @@
     },
     {
       "tutorialType": "TutorialType_StoryEventUnitStory",
+      "idolCardId": "",
+      "step": 1,
+      "subStep": 1,
+      "texts": []
+    },
+    {
+      "tutorialType": "TutorialType_Refine",
+      "idolCardId": "",
+      "step": 1,
+      "subStep": 1,
+      "texts": []
+    },
+    {
+      "tutorialType": "TutorialType_RefineTop",
+      "idolCardId": "",
+      "step": 1,
+      "subStep": 1,
+      "texts": []
+    },
+    {
+      "tutorialType": "TutorialType_RefineMainMemory",
+      "idolCardId": "",
+      "step": 1,
+      "subStep": 1,
+      "texts": []
+    },
+    {
+      "tutorialType": "TutorialType_RefineSubMemory",
+      "idolCardId": "",
+      "step": 1,
+      "subStep": 1,
+      "texts": []
+    },
+    {
+      "tutorialType": "TutorialType_RefinePark",
+      "idolCardId": "",
+      "step": 1,
+      "subStep": 1,
+      "texts": []
+    },
+    {
+      "tutorialType": "TutorialType_RefineScheduleStepLesson",
+      "idolCardId": "",
+      "step": 1,
+      "subStep": 1,
+      "texts": []
+    },
+    {
+      "tutorialType": "TutorialType_RefineStepAudition",
+      "idolCardId": "",
+      "step": 1,
+      "subStep": 1,
+      "texts": []
+    },
+    {
+      "tutorialType": "TutorialType_RefineStepLesson",
+      "idolCardId": "",
+      "step": 1,
+      "subStep": 1,
+      "texts": []
+    },
+    {
+      "tutorialType": "TutorialType_RefineStepSetup",
+      "idolCardId": "",
+      "step": 1,
+      "subStep": 1,
+      "texts": []
+    },
+    {
+      "tutorialType": "TutorialType_RefineActionPresentGroup",
+      "idolCardId": "",
+      "step": 1,
+      "subStep": 1,
+      "texts": []
+    },
+    {
+      "tutorialType": "TutorialType_RefineActionSubProduceCardSwap",
+      "idolCardId": "",
+      "step": 1,
+      "subStep": 1,
+      "texts": []
+    },
+    {
+      "tutorialType": "TutorialType_RefineMainMemoryEdit",
+      "idolCardId": "",
+      "step": 1,
+      "subStep": 1,
+      "texts": []
+    },
+    {
+      "tutorialType": "TutorialType_RefineSubMemoryEdit",
       "idolCardId": "",
       "step": 1,
       "subStep": 1,

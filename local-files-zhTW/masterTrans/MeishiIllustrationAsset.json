@@ -2438,6 +2438,22 @@
       "name": "強化月～星光璀璨～秦谷美鈴【銅】"
     },
     {
+      "id": "highscore-rush-hmsz-002-ranking-001",
+      "name": "強化月～星光璀璨～秦谷美鈴【虹】"
+    },
+    {
+      "id": "highscore-rush-hmsz-002-ranking-002",
+      "name": "強化月～星光璀璨～秦谷美鈴【金】"
+    },
+    {
+      "id": "highscore-rush-hmsz-002-ranking-003",
+      "name": "強化月～星光璀璨～秦谷美鈴【銀】"
+    },
+    {
+      "id": "highscore-rush-hmsz-002-ranking-004",
+      "name": "強化月～星光璀璨～秦谷美鈴【銅】"
+    },
+    {
       "id": "highscore-rush-hrnm-001-ranking-001",
       "name": "強化月～星光璀璨～姬崎莉波【虹】"
     },
@@ -3402,6 +3418,10 @@
       "name": "夢之感應"
     },
     {
+      "id": "shro-birthday-stream-logo-001",
+      "name": "筱澤廣生日2026"
+    },
+    {
       "id": "sign-amao-02",
       "name": "有村麻央"
     },
@@ -3652,6 +3672,118 @@
     {
       "id": "stamp-ttmr-03",
       "name": ""
+    },
+    {
+      "id": "tops-sense-amao-05",
+      "name": "TOPS感性有村麻央 5級"
+    },
+    {
+      "id": "tops-sense-amao-07-000",
+      "name": "TOPS感性 賽季0有村麻央 7級"
+    },
+    {
+      "id": "tops-sense-atbm-05",
+      "name": "TOPS感性雨夜燕 5級"
+    },
+    {
+      "id": "tops-sense-atbm-07-000",
+      "name": "TOPS感性 賽季0雨夜燕 7級"
+    },
+    {
+      "id": "tops-sense-fktn-05",
+      "name": "TOPS感性藤田琴音 5級"
+    },
+    {
+      "id": "tops-sense-fktn-07-000",
+      "name": "TOPS感性 賽季0藤田琴音 7級"
+    },
+    {
+      "id": "tops-sense-hkne-05",
+      "name": "TOPS感性冰渡香名江 5級"
+    },
+    {
+      "id": "tops-sense-hkne-07-000",
+      "name": "TOPS感性 賽季0冰渡香名江 7級"
+    },
+    {
+      "id": "tops-sense-hmsz-05",
+      "name": "TOPS感性秦谷美鈴 5級"
+    },
+    {
+      "id": "tops-sense-hmsz-07-000",
+      "name": "TOPS感性 賽季0秦谷美鈴 7級"
+    },
+    {
+      "id": "tops-sense-hrnm-05",
+      "name": "TOPS感性姬崎莉波 5級"
+    },
+    {
+      "id": "tops-sense-hrnm-07-000",
+      "name": "TOPS感性 賽季0姬崎莉波 7級"
+    },
+    {
+      "id": "tops-sense-hski-05",
+      "name": "TOPS感性花海咲季 5級"
+    },
+    {
+      "id": "tops-sense-hski-07-000",
+      "name": "TOPS感性 賽季0花海咲季 7級"
+    },
+    {
+      "id": "tops-sense-hume-05",
+      "name": "TOPS感性花海佑芽 5級"
+    },
+    {
+      "id": "tops-sense-hume-07-000",
+      "name": "TOPS感性 賽季0花海佑芽 7級"
+    },
+    {
+      "id": "tops-sense-jsna-05",
+      "name": "TOPS感性十王星南 5級"
+    },
+    {
+      "id": "tops-sense-jsna-07-000",
+      "name": "TOPS感性 賽季0十王星南 7級"
+    },
+    {
+      "id": "tops-sense-kcna-05",
+      "name": "TOPS感性倉本千奈 5級"
+    },
+    {
+      "id": "tops-sense-kcna-07-000",
+      "name": "TOPS感性 賽季0倉本千奈 7級"
+    },
+    {
+      "id": "tops-sense-kllj-05",
+      "name": "TOPS感性葛城莉莉婭 5級"
+    },
+    {
+      "id": "tops-sense-kllj-07-000",
+      "name": "TOPS感性 賽季0葛城莉莉婭 7級"
+    },
+    {
+      "id": "tops-sense-shro-05",
+      "name": "TOPS感性筱澤廣 5級"
+    },
+    {
+      "id": "tops-sense-shro-07-000",
+      "name": "TOPS感性 賽季0筱澤廣 7級"
+    },
+    {
+      "id": "tops-sense-ssmk-05",
+      "name": "TOPS感性紫雲清夏 5級"
+    },
+    {
+      "id": "tops-sense-ssmk-07-000",
+      "name": "TOPS感性 賽季0紫雲清夏 7級"
+    },
+    {
+      "id": "tops-sense-ttmr-05",
+      "name": "TOPS感性月村手毬 5級"
+    },
+    {
+      "id": "tops-sense-ttmr-07-000",
+      "name": "TOPS感性 賽季0月村手毬 7級"
     },
     {
       "id": "ttmr-birthday-stream-logo-001",

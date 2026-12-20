@@ -143,8 +143,8 @@
       "mainTaskGroupId": "main_task_group-01-01",
       "number": 20,
       "title": "初星課題20",
-      "description": "去獲得{threshold}個成就吧",
-      "homeDescription": "去獲得{threshold}個成就吧"
+      "description": "獲得{threshold}個成就吧",
+      "homeDescription": "獲得{threshold}個成就吧"
     },
     {
       "mainTaskGroupId": "main_task_group-01-01",
@@ -178,8 +178,8 @@
       "mainTaskGroupId": "main_task_group-01-01",
       "number": 25,
       "title": "初星課題25",
-      "description": "去培育不同的偶像{threshold}人吧",
-      "homeDescription": "去培育不同的偶像{threshold}人吧"
+      "description": "去完成{threshold}名不同偶像的培育吧",
+      "homeDescription": "去完成{threshold}名不同偶像的培育吧"
     },
     {
       "mainTaskGroupId": "main_task_group-01-01",
@@ -269,8 +269,8 @@
       "mainTaskGroupId": "main_task_group-01-01",
       "number": 38,
       "title": "初星課題38",
-      "description": "去獲得{threshold}個成就吧",
-      "homeDescription": "去獲得{threshold}個成就吧"
+      "description": "獲得{threshold}個成就吧",
+      "homeDescription": "獲得{threshold}個成就吧"
     },
     {
       "mainTaskGroupId": "main_task_group-01-01",
@@ -325,8 +325,8 @@
       "mainTaskGroupId": "main_task_group-01-01",
       "number": 46,
       "title": "初星課題46",
-      "description": "在培育中讓任意屬性值達到600吧",
-      "homeDescription": "在培育中讓任意屬性值達到600吧"
+      "description": "在培育中讓任意屬性值達到600以上吧",
+      "homeDescription": "在培育中讓任意屬性值達到600以上吧"
     },
     {
       "mainTaskGroupId": "main_task_group-01-01",
@@ -339,8 +339,8 @@
       "mainTaskGroupId": "main_task_group-01-01",
       "number": 48,
       "title": "初星課題48",
-      "description": "讓競技場的組合綜合實力超過{threshold}吧",
-      "homeDescription": "讓競技場的組合綜合實力超過{threshold}吧"
+      "description": "讓競技場的組合綜合實力達到{threshold}以上吧",
+      "homeDescription": "讓競技場的組合綜合實力達到{threshold}以上吧"
     },
     {
       "mainTaskGroupId": "main_task_group-01-01",
@@ -402,8 +402,8 @@
       "mainTaskGroupId": "main_task_group-01-01",
       "number": 57,
       "title": "初星課題57",
-      "description": "在培育中讓任意屬性值達到800吧",
-      "homeDescription": "在培育中讓任意屬性值達到800吧"
+      "description": "在培育中讓任意屬性值達到800以上吧",
+      "homeDescription": "在培育中讓任意屬性值達到800以上吧"
     },
     {
       "mainTaskGroupId": "main_task_group-01-01",
@@ -430,29 +430,29 @@
       "mainTaskGroupId": "main_task_group-02-01",
       "number": 1,
       "title": "P課題1",
-      "description": "讓競技場的組合綜合實力超過{threshold}吧",
-      "homeDescription": "讓競技場的組合綜合實力超過{threshold}吧"
+      "description": "讓競技場的組合綜合實力達到{threshold}以上吧",
+      "homeDescription": "讓競技場的組合綜合實力達到{threshold}以上吧"
     },
     {
       "mainTaskGroupId": "main_task_group-02-01",
       "number": 2,
       "title": "P課題2",
-      "description": "去獲得{threshold}個成就吧",
-      "homeDescription": "去獲得{threshold}個成就吧"
+      "description": "獲得{threshold}個成就吧",
+      "homeDescription": "獲得{threshold}個成就吧"
     },
     {
       "mainTaskGroupId": "main_task_group-02-01",
       "number": 3,
       "title": "P課題3",
-      "description": "在培育中讓任意屬性值達到1000吧",
-      "homeDescription": "在培育中讓任意屬性值達到1000吧"
+      "description": "在培育中讓任意屬性值達到1000以上吧",
+      "homeDescription": "在培育中讓任意屬性值達到1000以上吧"
     },
     {
       "mainTaskGroupId": "main_task_group-02-01",
       "number": 4,
       "title": "P課題4",
-      "description": "在競技場上獲得{threshold}以上的得分吧",
-      "homeDescription": "在競技場上獲得{threshold}以上的得分吧"
+      "description": "在競技場中獲得{threshold}以上的得分吧",
+      "homeDescription": "在競技場中獲得{threshold}以上的得分吧"
     },
     {
       "mainTaskGroupId": "main_task_group-02-01",
@@ -500,8 +500,8 @@
       "mainTaskGroupId": "main_task_group-02-01",
       "number": 11,
       "title": "P課題11",
-      "description": "去獲得{threshold}個成就吧",
-      "homeDescription": "去獲得{threshold}個成就吧"
+      "description": "獲得{threshold}個成就吧",
+      "homeDescription": "獲得{threshold}個成就吧"
     },
     {
       "mainTaskGroupId": "main_task_group-02-01",
@@ -556,8 +556,8 @@
       "mainTaskGroupId": "main_task_group-02-01",
       "number": 19,
       "title": "P課題19",
-      "description": "去獲得{threshold}個成就吧",
-      "homeDescription": "去獲得{threshold}個成就吧"
+      "description": "獲得{threshold}個成就吧",
+      "homeDescription": "獲得{threshold}個成就吧"
     },
     {
       "mainTaskGroupId": "main_task_group-02-01",
@@ -570,15 +570,15 @@
       "mainTaskGroupId": "main_task_group-02-01",
       "number": 21,
       "title": "P課題21",
-      "description": "在競技場上獲得{threshold}以上的得分吧",
-      "homeDescription": "在競技場上獲得{threshold}以上的得分吧"
+      "description": "在競技場中獲得{threshold}以上的得分吧",
+      "homeDescription": "在競技場中獲得{threshold}以上的得分吧"
     },
     {
       "mainTaskGroupId": "main_task_group-02-01",
       "number": 22,
       "title": "P課題22",
-      "description": "讓競技場的組合綜合實力超過{threshold}吧",
-      "homeDescription": "讓競技場的組合綜合實力超過{threshold}吧"
+      "description": "讓競技場的組合綜合實力達到{threshold}以上吧",
+      "homeDescription": "讓競技場的組合綜合實力達到{threshold}以上吧"
     },
     {
       "mainTaskGroupId": "main_task_group-02-01",
@@ -605,8 +605,8 @@
       "mainTaskGroupId": "main_task_group-02-01",
       "number": 26,
       "title": "P課題26",
-      "description": "去獲得{threshold}個成就吧",
-      "homeDescription": "去獲得{threshold}個成就吧"
+      "description": "獲得{threshold}個成就吧",
+      "homeDescription": "獲得{threshold}個成就吧"
     },
     {
       "mainTaskGroupId": "main_task_group-02-01",
@@ -640,8 +640,8 @@
       "mainTaskGroupId": "main_task_group-02-01",
       "number": 31,
       "title": "P課題31",
-      "description": "在競技場上獲得{threshold}以上的得分吧",
-      "homeDescription": "在競技場上獲得{threshold}以上的得分吧"
+      "description": "在競技場中獲得{threshold}以上的得分吧",
+      "homeDescription": "在競技場中獲得{threshold}以上的得分吧"
     },
     {
       "mainTaskGroupId": "main_task_group-02-01",
@@ -654,8 +654,8 @@
       "mainTaskGroupId": "main_task_group-02-01",
       "number": 33,
       "title": "P課題33",
-      "description": "去獲得{threshold}個成就吧",
-      "homeDescription": "去獲得{threshold}個成就吧"
+      "description": "獲得{threshold}個成就吧",
+      "homeDescription": "獲得{threshold}個成就吧"
     },
     {
       "mainTaskGroupId": "main_task_group-02-01",
@@ -689,8 +689,8 @@
       "mainTaskGroupId": "main_task_group-02-01",
       "number": 38,
       "title": "P課題38",
-      "description": "讓競技場的組合綜合實力超過{threshold}吧",
-      "homeDescription": "讓競技場的組合綜合實力超過{threshold}吧"
+      "description": "讓競技場的組合綜合實力達到{threshold}以上吧",
+      "homeDescription": "讓競技場的組合綜合實力達到{threshold}以上吧"
     },
     {
       "mainTaskGroupId": "main_task_group-02-01",
@@ -703,8 +703,8 @@
       "mainTaskGroupId": "main_task_group-02-01",
       "number": 40,
       "title": "P課題40",
-      "description": "去獲得{threshold}個成就吧",
-      "homeDescription": "去獲得{threshold}個成就吧"
+      "description": "獲得{threshold}個成就吧",
+      "homeDescription": "獲得{threshold}個成就吧"
     },
     {
       "mainTaskGroupId": "main_task_group-02-01",
@@ -738,8 +738,8 @@
       "mainTaskGroupId": "main_task_group-02-01",
       "number": 45,
       "title": "P課題45",
-      "description": "去獲得{threshold}個成就吧",
-      "homeDescription": "去獲得{threshold}個成就吧"
+      "description": "獲得{threshold}個成就吧",
+      "homeDescription": "獲得{threshold}個成就吧"
     },
     {
       "mainTaskGroupId": "main_task_group-02-01",
@@ -766,8 +766,8 @@
       "mainTaskGroupId": "main_task_group-02-01",
       "number": 49,
       "title": "P課題49",
-      "description": "在競技場上獲得{threshold}以上的得分吧",
-      "homeDescription": "在競技場上獲得{threshold}以上的得分吧"
+      "description": "在競技場中獲得{threshold}以上的得分吧",
+      "homeDescription": "在競技場中獲得{threshold}以上的得分吧"
     },
     {
       "mainTaskGroupId": "main_task_group-02-01",
@@ -815,8 +815,8 @@
       "mainTaskGroupId": "main_task_group-02-01",
       "number": 56,
       "title": "P課題56",
-      "description": "讓競技場的組合綜合實力超過{threshold}吧",
-      "homeDescription": "讓競技場的組合綜合實力超過{threshold}吧"
+      "description": "讓競技場的組合綜合實力達到{threshold}以上吧",
+      "homeDescription": "讓競技場的組合綜合實力達到{threshold}以上吧"
     },
     {
       "mainTaskGroupId": "main_task_group-02-01",
@@ -829,8 +829,8 @@
       "mainTaskGroupId": "main_task_group-02-01",
       "number": 58,
       "title": "P課題58",
-      "description": "去獲得{threshold}個成就吧",
-      "homeDescription": "去獲得{threshold}個成就吧"
+      "description": "獲得{threshold}個成就吧",
+      "homeDescription": "獲得{threshold}個成就吧"
     },
     {
       "mainTaskGroupId": "main_task_group-02-01",
@@ -849,7 +849,7 @@
     {
       "mainTaskGroupId": "main_task_group-02-01",
       "number": 61,
-      "title": "P課題51",
+      "title": "P課題61",
       "description": "在偶像之路上累計獲得{threshold}顆以上的★吧",
       "homeDescription": "在偶像之路上累計獲得{threshold}顆以上的★吧"
     },
@@ -864,8 +864,8 @@
       "mainTaskGroupId": "main_task_group-02-01",
       "number": 63,
       "title": "P課題63",
-      "description": "在競技場上獲得{threshold}以上的得分吧",
-      "homeDescription": "在競技場上獲得{threshold}以上的得分吧"
+      "description": "在競技場中獲得{threshold}以上的得分吧",
+      "homeDescription": "在競技場中獲得{threshold}以上的得分吧"
     },
     {
       "mainTaskGroupId": "main_task_group-02-01",
@@ -899,15 +899,15 @@
       "mainTaskGroupId": "main_task_group-02-01",
       "number": 68,
       "title": "P課題68",
-      "description": "累計獲得{threshold}名粉絲吧",
-      "homeDescription": "累計獲得{threshold}名粉絲吧"
+      "description": "累計粉絲數達到{threshold}人吧",
+      "homeDescription": "累計粉絲數達到{threshold}人吧"
     },
     {
       "mainTaskGroupId": "main_task_group-02-01",
       "number": 69,
       "title": "P課題69",
-      "description": "去獲得{threshold}個成就吧",
-      "homeDescription": "去獲得{threshold}個成就吧"
+      "description": "獲得{threshold}個成就吧",
+      "homeDescription": "獲得{threshold}個成就吧"
     },
     {
       "mainTaskGroupId": "main_task_group-02-01",
@@ -927,8 +927,8 @@
       "mainTaskGroupId": "main_task_group-02-01",
       "number": 72,
       "title": "P課題72",
-      "description": "讓競技場的組合綜合實力超過{threshold}吧",
-      "homeDescription": "讓競技場的組合綜合實力超過{threshold}吧"
+      "description": "讓競技場的組合綜合實力達到{threshold}以上吧",
+      "homeDescription": "讓競技場的組合綜合實力達到{threshold}以上吧"
     },
     {
       "mainTaskGroupId": "main_task_group-02-01",
@@ -955,8 +955,8 @@
       "mainTaskGroupId": "main_task_group-02-01",
       "number": 76,
       "title": "P課題76",
-      "description": "在競技場上獲得{threshold}以上的得分吧",
-      "homeDescription": "在競技場上獲得{threshold}以上的得分吧"
+      "description": "在競技場中獲得{threshold}以上的得分吧",
+      "homeDescription": "在競技場中獲得{threshold}以上的得分吧"
     },
     {
       "mainTaskGroupId": "main_task_group-02-01",
@@ -976,15 +976,15 @@
       "mainTaskGroupId": "main_task_group-02-01",
       "number": 79,
       "title": "P課題79",
-      "description": "去獲得{threshold}個成就吧",
-      "homeDescription": "去獲得{threshold}個成就吧"
+      "description": "獲得{threshold}個成就吧",
+      "homeDescription": "獲得{threshold}個成就吧"
     },
     {
       "mainTaskGroupId": "main_task_group-02-01",
       "number": 80,
       "title": "P課題80",
-      "description": "讓競技場的組合綜合實力超過{threshold}吧",
-      "homeDescription": "讓競技場的組合綜合實力超過{threshold}吧"
+      "description": "讓競技場的組合綜合實力達到{threshold}以上吧",
+      "homeDescription": "讓競技場的組合綜合實力達到{threshold}以上吧"
     },
     {
       "mainTaskGroupId": "main_task_group-02-01",
@@ -1025,15 +1025,15 @@
       "mainTaskGroupId": "main_task_group-02-01",
       "number": 86,
       "title": "P課題86",
-      "description": "累計獲得{threshold}培育評價吧",
-      "homeDescription": "累計獲得{threshold}培育評價吧"
+      "description": "累計獲得{threshold}的培育評價吧",
+      "homeDescription": "累計獲得{threshold}的培育評價吧"
     },
     {
       "mainTaskGroupId": "main_task_group-02-01",
       "number": 87,
       "title": "P課題87",
-      "description": "在競技場上獲得{threshold}以上的得分吧",
-      "homeDescription": "在競技場上獲得{threshold}以上的得分吧"
+      "description": "在競技場中獲得{threshold}以上的得分吧",
+      "homeDescription": "在競技場中獲得{threshold}以上的得分吧"
     },
     {
       "mainTaskGroupId": "main_task_group-02-01",
@@ -1053,8 +1053,8 @@
       "mainTaskGroupId": "main_task_group-02-01",
       "number": 90,
       "title": "P課題90",
-      "description": "去獲得{threshold}個成就吧",
-      "homeDescription": "去獲得{threshold}個成就吧"
+      "description": "獲得{threshold}個成就吧",
+      "homeDescription": "獲得{threshold}個成就吧"
     },
     {
       "mainTaskGroupId": "main_task_group-02-01",
@@ -1172,8 +1172,8 @@
       "mainTaskGroupId": "main_task_group-03-01",
       "number": 7,
       "title": "P課題2-7",
-      "description": "讓十王星南的親密度Lv達到{threshold}吧",
-      "homeDescription": "讓十王星南的親密度Lv達到{threshold}吧"
+      "description": "將十王星南的親密度提升至Lv{threshold}吧",
+      "homeDescription": "將十王星南的親密度提升至Lv{threshold}吧"
     },
     {
       "mainTaskGroupId": "main_task_group-03-01",
@@ -1193,22 +1193,22 @@
       "mainTaskGroupId": "main_task_group-03-01",
       "number": 10,
       "title": "P課題2-10",
-      "description": "讓十王星南的親密度Lv達到{threshold}吧",
-      "homeDescription": "讓十王星南的親密度Lv達到{threshold}吧"
+      "description": "將十王星南的親密度提升至Lv{threshold}吧",
+      "homeDescription": "將十王星南的親密度提升至Lv{threshold}吧"
     },
     {
       "mainTaskGroupId": "main_task_group-03-01",
       "number": 11,
       "title": "P課題2-11",
-      "description": "去獲得{threshold}個成就吧",
-      "homeDescription": "去獲得{threshold}個成就吧"
+      "description": "獲得{threshold}個成就吧",
+      "homeDescription": "獲得{threshold}個成就吧"
     },
     {
       "mainTaskGroupId": "main_task_group-03-01",
       "number": 12,
       "title": "P課題2-12",
-      "description": "讓十王星南的親密度Lv達到{threshold}吧",
-      "homeDescription": "讓十王星南的親密度Lv達到{threshold}吧"
+      "description": "將十王星南的親密度提升至Lv{threshold}吧",
+      "homeDescription": "將十王星南的親密度提升至Lv{threshold}吧"
     },
     {
       "mainTaskGroupId": "main_task_group-03-01",
@@ -1228,8 +1228,8 @@
       "mainTaskGroupId": "main_task_group-03-01",
       "number": 15,
       "title": "P課題2-15",
-      "description": "在競技場上獲得{threshold}以上的得分吧",
-      "homeDescription": "在競技場上獲得{threshold}以上的得分吧"
+      "description": "在競技場中獲得{threshold}以上的得分吧",
+      "homeDescription": "在競技場中獲得{threshold}以上的得分吧"
     },
     {
       "mainTaskGroupId": "main_task_group-03-01",
@@ -1263,8 +1263,8 @@
       "mainTaskGroupId": "main_task_group-03-01",
       "number": 20,
       "title": "P課題2-20",
-      "description": "讓競技場的組合綜合實力超過{threshold}吧",
-      "homeDescription": "讓競技場的組合綜合實力超過{threshold}吧"
+      "description": "讓競技場的組合綜合實力達到{threshold}以上吧",
+      "homeDescription": "讓競技場的組合綜合實力達到{threshold}以上吧"
     },
     {
       "mainTaskGroupId": "main_task_group-03-01",
@@ -1284,22 +1284,22 @@
       "mainTaskGroupId": "main_task_group-03-01",
       "number": 23,
       "title": "P課題2-23",
-      "description": "去獲得{threshold}個成就吧",
-      "homeDescription": "去獲得{threshold}個成就吧"
+      "description": "獲得{threshold}個成就吧",
+      "homeDescription": "獲得{threshold}個成就吧"
     },
     {
       "mainTaskGroupId": "main_task_group-03-01",
       "number": 24,
       "title": "P課題2-24",
-      "description": "在培育中讓任意屬性值達到1500吧",
-      "homeDescription": "在培育中讓任意屬性值達到1500吧"
+      "description": "在培育中讓任意屬性值達到1500以上吧",
+      "homeDescription": "在培育中讓任意屬性值達到1500以上吧"
     },
     {
       "mainTaskGroupId": "main_task_group-03-01",
       "number": 25,
       "title": "P課題2-25",
-      "description": "在競技場上獲得{threshold}以上的得分吧",
-      "homeDescription": "在競技場上獲得{threshold}以上的得分吧"
+      "description": "在競技場中獲得{threshold}以上的得分吧",
+      "homeDescription": "在競技場中獲得{threshold}以上的得分吧"
     },
     {
       "mainTaskGroupId": "main_task_group-03-01",
@@ -1319,8 +1319,8 @@
       "mainTaskGroupId": "main_task_group-03-01",
       "number": 28,
       "title": "P課題2-28",
-      "description": "累計獲得{threshold}名粉絲吧",
-      "homeDescription": "累計獲得{threshold}名粉絲吧"
+      "description": "累計粉絲數達到{threshold}人吧",
+      "homeDescription": "累計粉絲數達到{threshold}人吧"
     },
     {
       "mainTaskGroupId": "main_task_group-03-01",
@@ -1340,8 +1340,8 @@
       "mainTaskGroupId": "main_task_group-03-01",
       "number": 31,
       "title": "P課題2-31",
-      "description": "讓競技場的組合綜合實力超過{threshold}吧",
-      "homeDescription": "讓競技場的組合綜合實力超過{threshold}吧"
+      "description": "讓競技場的組合綜合實力達到{threshold}以上吧",
+      "homeDescription": "讓競技場的組合綜合實力達到{threshold}以上吧"
     },
     {
       "mainTaskGroupId": "main_task_group-03-01",
@@ -1375,8 +1375,8 @@
       "mainTaskGroupId": "main_task_group-03-01",
       "number": 36,
       "title": "P課題2-36",
-      "description": "在競技場上獲得{threshold}以上的得分吧",
-      "homeDescription": "在競技場上獲得{threshold}以上的得分吧"
+      "description": "在競技場中獲得{threshold}以上的得分吧",
+      "homeDescription": "在競技場中獲得{threshold}以上的得分吧"
     },
     {
       "mainTaskGroupId": "main_task_group-03-01",
@@ -1396,78 +1396,78 @@
       "mainTaskGroupId": "main_task_group-03-01",
       "number": 39,
       "title": "P課題2-39",
-      "description": "讓花海咲季的親密度Lv達到{threshold}吧",
-      "homeDescription": "讓花海咲季的親密度Lv達到{threshold}吧"
+      "description": "將花海咲季的親密度提升至Lv{threshold}吧",
+      "homeDescription": "將花海咲季的親密度提升至Lv{threshold}吧"
     },
     {
       "mainTaskGroupId": "main_task_group-03-01",
       "number": 40,
       "title": "P課題2-40",
-      "description": "讓月村手毬的親密度Lv達到{threshold}吧",
-      "homeDescription": "讓月村手毬的親密度Lv達到{threshold}吧"
+      "description": "將月村手毬的親密度提升至Lv{threshold}吧",
+      "homeDescription": "將月村手毬的親密度提升至Lv{threshold}吧"
     },
     {
       "mainTaskGroupId": "main_task_group-03-01",
       "number": 41,
       "title": "P課題2-41",
-      "description": "讓藤田琴音的親密度Lv達到{threshold}吧",
-      "homeDescription": "讓藤田琴音的親密度Lv達到{threshold}吧"
+      "description": "將藤田琴音的親密度提升至Lv{threshold}吧",
+      "homeDescription": "將藤田琴音的親密度提升至Lv{threshold}吧"
     },
     {
       "mainTaskGroupId": "main_task_group-03-01",
       "number": 42,
       "title": "P課題2-42",
-      "description": "讓有村麻央的親密度Lv達到{threshold}吧",
-      "homeDescription": "讓有村麻央的親密度Lv達到{threshold}吧"
+      "description": "將有村麻央的親密度提升至Lv{threshold}吧",
+      "homeDescription": "將有村麻央的親密度提升至Lv{threshold}吧"
     },
     {
       "mainTaskGroupId": "main_task_group-03-01",
       "number": 43,
       "title": "P課題2-43",
-      "description": "讓葛城莉莉婭的親密度Lv達到{threshold}吧",
-      "homeDescription": "讓葛城莉莉婭的親密度Lv達到{threshold}吧"
+      "description": "將葛城莉莉婭的親密度提升至Lv{threshold}吧",
+      "homeDescription": "將葛城莉莉婭的親密度提升至Lv{threshold}吧"
     },
     {
       "mainTaskGroupId": "main_task_group-03-01",
       "number": 44,
       "title": "P課題2-44",
-      "description": "讓倉本千奈的親密度Lv達到{threshold}吧",
-      "homeDescription": "讓倉本千奈的親密度Lv達到{threshold}吧"
+      "description": "將倉本千奈的親密度提升至Lv{threshold}吧",
+      "homeDescription": "將倉本千奈的親密度提升至Lv{threshold}吧"
     },
     {
       "mainTaskGroupId": "main_task_group-03-01",
       "number": 45,
       "title": "P課題2-45",
-      "description": "讓紫雲清夏的親密度Lv達到{threshold}吧",
-      "homeDescription": "讓紫雲清夏的親密度Lv達到{threshold}吧"
+      "description": "將紫雲清夏的親密度提升至Lv{threshold}吧",
+      "homeDescription": "將紫雲清夏的親密度提升至Lv{threshold}吧"
     },
     {
       "mainTaskGroupId": "main_task_group-03-01",
       "number": 46,
       "title": "P課題2-46",
-      "description": "讓筱澤廣的親密度Lv達到{threshold}吧",
-      "homeDescription": "讓筱澤廣的親密度Lv達到{threshold}吧"
+      "description": "將筱澤廣的親密度提升至Lv{threshold}吧",
+      "homeDescription": "將筱澤廣的親密度提升至Lv{threshold}吧"
     },
     {
       "mainTaskGroupId": "main_task_group-03-01",
       "number": 47,
       "title": "P課題2-47",
-      "description": "讓花海佑芽的親密度Lv達到{threshold}吧",
-      "homeDescription": "讓花海佑芽的親密度Lv達到{threshold}吧"
+      "description": "將花海佑芽的親密度提升至Lv{threshold}吧",
+      "homeDescription": "將花海佑芽的親密度提升至Lv{threshold}吧"
     },
     {
       "mainTaskGroupId": "main_task_group-03-01",
       "number": 48,
       "title": "P課題2-48",
-      "description": "讓姬崎莉波的親密度Lv達到{threshold}吧",
-      "homeDescription": "讓姬崎莉波的親密度Lv達到{threshold}吧"
+      "description": "將姬崎莉波的親密度提升至Lv{threshold}吧",
+      "homeDescription": "將姬崎莉波的親密度提升至Lv{threshold}吧"
     },
     {
       "mainTaskGroupId": "main_task_group-03-01",
       "number": 49,
       "title": "P課題2-49",
-      "description": "讓十王星南的親密度Lv達到{threshold}吧",
-      "homeDescription": "讓十王星南的親密度Lv達到{threshold}吧"
+      "description": "將十王星南的親密度提升至Lv{threshold}吧",
+      "homeDescription": "將十王星南的親密度提升至Lv{threshold}吧"
     },
     {
       "mainTaskGroupId": "main_task_group-03-01",
@@ -1487,8 +1487,8 @@
       "mainTaskGroupId": "main_task_group-03-01",
       "number": 52,
       "title": "P課題52",
-      "description": "去獲得{threshold}個成就吧",
-      "homeDescription": "去獲得{threshold}個成就吧"
+      "description": "獲得{threshold}個成就吧",
+      "homeDescription": "獲得{threshold}個成就吧"
     },
     {
       "mainTaskGroupId": "main_task_group-03-01",
@@ -1501,15 +1501,15 @@
       "mainTaskGroupId": "main_task_group-03-01",
       "number": 54,
       "title": "P課題54",
-      "description": "讓競技場的組合綜合實力超過{threshold}吧",
-      "homeDescription": "讓競技場的組合綜合實力超過{threshold}吧"
+      "description": "讓競技場的組合綜合實力達到{threshold}以上吧",
+      "homeDescription": "讓競技場的組合綜合實力達到{threshold}以上吧"
     },
     {
       "mainTaskGroupId": "main_task_group-03-01",
       "number": 55,
       "title": "P課題55",
-      "description": "在競技場上獲得{threshold}以上的得分吧",
-      "homeDescription": "在競技場上獲得{threshold}以上的得分吧"
+      "description": "在競技場中獲得{threshold}以上的得分吧",
+      "homeDescription": "在競技場中獲得{threshold}以上的得分吧"
     },
     {
       "mainTaskGroupId": "main_task_group-03-01",
@@ -1536,8 +1536,8 @@
       "mainTaskGroupId": "main_task_group-03-01",
       "number": 59,
       "title": "P課題59",
-      "description": "去獲得{threshold}個成就吧",
-      "homeDescription": "去獲得{threshold}個成就吧"
+      "description": "獲得{threshold}個成就吧",
+      "homeDescription": "獲得{threshold}個成就吧"
     },
     {
       "mainTaskGroupId": "main_task_group-03-01",
@@ -1549,7 +1549,7 @@
     {
       "mainTaskGroupId": "main_task_group-03-01",
       "number": 61,
-      "title": "P課題51",
+      "title": "P課題61",
       "description": "在偶像之路上累計獲得{threshold}顆以上的★吧",
       "homeDescription": "在偶像之路上累計獲得{threshold}顆以上的★吧"
     },
@@ -1557,22 +1557,22 @@
       "mainTaskGroupId": "main_task_group-03-01",
       "number": 62,
       "title": "P課題62",
-      "description": "讓競技場的組合綜合實力超過{threshold}吧",
-      "homeDescription": "讓競技場的組合綜合實力超過{threshold}吧"
+      "description": "讓競技場的組合綜合實力達到{threshold}以上吧",
+      "homeDescription": "讓競技場的組合綜合實力達到{threshold}以上吧"
     },
     {
       "mainTaskGroupId": "main_task_group-03-01",
       "number": 63,
       "title": "P課題63",
-      "description": "在競技場上獲得{threshold}以上的得分吧",
-      "homeDescription": "在競技場上獲得{threshold}以上的得分吧"
+      "description": "在競技場中獲得{threshold}以上的得分吧",
+      "homeDescription": "在競技場中獲得{threshold}以上的得分吧"
     },
     {
       "mainTaskGroupId": "main_task_group-03-01",
       "number": 64,
       "title": "P課題64",
-      "description": "累計獲得{threshold}名粉絲吧",
-      "homeDescription": "累計獲得{threshold}名粉絲吧"
+      "description": "累計粉絲數達到{threshold}人吧",
+      "homeDescription": "累計粉絲數達到{threshold}人吧"
     },
     {
       "mainTaskGroupId": "main_task_group-03-01",
@@ -1613,8 +1613,8 @@
       "mainTaskGroupId": "main_task_group-03-01",
       "number": 70,
       "title": "P課題70",
-      "description": "去獲得{threshold}個成就吧",
-      "homeDescription": "去獲得{threshold}個成就吧"
+      "description": "獲得{threshold}個成就吧",
+      "homeDescription": "獲得{threshold}個成就吧"
     },
     {
       "mainTaskGroupId": "main_task_group-03-01",
@@ -1648,15 +1648,15 @@
       "mainTaskGroupId": "main_task_group-03-01",
       "number": 75,
       "title": "P課題75",
-      "description": "讓競技場的組合綜合實力超過{threshold}吧",
-      "homeDescription": "讓競技場的組合綜合實力超過{threshold}吧"
+      "description": "讓競技場的組合綜合實力達到{threshold}以上吧",
+      "homeDescription": "讓競技場的組合綜合實力達到{threshold}以上吧"
     },
     {
       "mainTaskGroupId": "main_task_group-03-01",
       "number": 76,
       "title": "P課題76",
-      "description": "在競技場上獲得{threshold}以上的得分吧",
-      "homeDescription": "在競技場上獲得{threshold}以上的得分吧"
+      "description": "在競技場中獲得{threshold}以上的得分吧",
+      "homeDescription": "在競技場中獲得{threshold}以上的得分吧"
     },
     {
       "mainTaskGroupId": "main_task_group-03-01",
@@ -1676,15 +1676,15 @@
       "mainTaskGroupId": "main_task_group-03-01",
       "number": 79,
       "title": "P課題79",
-      "description": "累計獲得{threshold}名粉絲吧",
-      "homeDescription": "累計獲得{threshold}名粉絲吧"
+      "description": "累計粉絲數達到{threshold}人吧",
+      "homeDescription": "累計粉絲數達到{threshold}人吧"
     },
     {
       "mainTaskGroupId": "main_task_group-03-01",
       "number": 80,
       "title": "P課題80",
-      "description": "去獲得{threshold}個成就吧",
-      "homeDescription": "去獲得{threshold}個成就吧"
+      "description": "獲得{threshold}個成就吧",
+      "homeDescription": "獲得{threshold}個成就吧"
     },
     {
       "mainTaskGroupId": "main_task_group-03-01",
@@ -1697,78 +1697,78 @@
       "mainTaskGroupId": "main_task_group-03-01",
       "number": 82,
       "title": "P課題82",
-      "description": "讓花海咲季的親密度Lv達到{threshold}吧",
-      "homeDescription": "讓花海咲季的親密度Lv達到{threshold}吧"
+      "description": "將花海咲季的親密度提升至Lv{threshold}吧",
+      "homeDescription": "將花海咲季的親密度提升至Lv{threshold}吧"
     },
     {
       "mainTaskGroupId": "main_task_group-03-01",
       "number": 83,
       "title": "P課題83",
-      "description": "讓月村手毬的親密度Lv達到{threshold}吧",
-      "homeDescription": "讓月村手毬的親密度Lv達到{threshold}吧"
+      "description": "將月村手毬的親密度提升至Lv{threshold}吧",
+      "homeDescription": "將月村手毬的親密度提升至Lv{threshold}吧"
     },
     {
       "mainTaskGroupId": "main_task_group-03-01",
       "number": 84,
       "title": "P課題84",
-      "description": "讓藤田琴音的親密度Lv達到{threshold}吧",
-      "homeDescription": "讓藤田琴音的親密度Lv達到{threshold}吧"
+      "description": "將藤田琴音的親密度提升至Lv{threshold}吧",
+      "homeDescription": "將藤田琴音的親密度提升至Lv{threshold}吧"
     },
     {
       "mainTaskGroupId": "main_task_group-03-01",
       "number": 85,
       "title": "P課題85",
-      "description": "讓有村麻央的親密度Lv達到{threshold}吧",
-      "homeDescription": "讓有村麻央的親密度Lv達到{threshold}吧"
+      "description": "將有村麻央的親密度提升至Lv{threshold}吧",
+      "homeDescription": "將有村麻央的親密度提升至Lv{threshold}吧"
     },
     {
       "mainTaskGroupId": "main_task_group-03-01",
       "number": 86,
       "title": "P課題86",
-      "description": "讓葛城莉莉婭的親密度Lv達到{threshold}吧",
-      "homeDescription": "讓葛城莉莉婭的親密度Lv達到{threshold}吧"
+      "description": "將葛城莉莉婭的親密度提升至Lv{threshold}吧",
+      "homeDescription": "將葛城莉莉婭的親密度提升至Lv{threshold}吧"
     },
     {
       "mainTaskGroupId": "main_task_group-03-01",
       "number": 87,
       "title": "P課題87",
-      "description": "讓倉本千奈的親密度Lv達到{threshold}吧",
-      "homeDescription": "讓倉本千奈的親密度Lv達到{threshold}吧"
+      "description": "將倉本千奈的親密度提升至Lv{threshold}吧",
+      "homeDescription": "將倉本千奈的親密度提升至Lv{threshold}吧"
     },
     {
       "mainTaskGroupId": "main_task_group-03-01",
       "number": 88,
       "title": "P課題88",
-      "description": "讓紫雲清夏的親密度Lv達到{threshold}吧",
-      "homeDescription": "讓紫雲清夏的親密度Lv達到{threshold}吧"
+      "description": "將紫雲清夏的親密度提升至Lv{threshold}吧",
+      "homeDescription": "將紫雲清夏的親密度提升至Lv{threshold}吧"
     },
     {
       "mainTaskGroupId": "main_task_group-03-01",
       "number": 89,
       "title": "P課題89",
-      "description": "讓筱澤廣的親密度Lv達到{threshold}吧",
-      "homeDescription": "讓筱澤廣的親密度Lv達到{threshold}吧"
+      "description": "將筱澤廣的親密度提升至Lv{threshold}吧",
+      "homeDescription": "將筱澤廣的親密度提升至Lv{threshold}吧"
     },
     {
       "mainTaskGroupId": "main_task_group-03-01",
       "number": 90,
       "title": "P課題90",
-      "description": "讓十王星南的親密度Lv達到{threshold}吧",
-      "homeDescription": "讓十王星南的親密度Lv達到{threshold}吧"
+      "description": "將十王星南的親密度提升至Lv{threshold}吧",
+      "homeDescription": "將十王星南的親密度提升至Lv{threshold}吧"
     },
     {
       "mainTaskGroupId": "main_task_group-03-01",
       "number": 91,
       "title": "P課題91",
-      "description": "讓花海佑芽的親密度Lv達到{threshold}吧",
-      "homeDescription": "讓花海佑芽的親密度Lv達到{threshold}吧"
+      "description": "將花海佑芽的親密度提升至Lv{threshold}吧",
+      "homeDescription": "將花海佑芽的親密度提升至Lv{threshold}吧"
     },
     {
       "mainTaskGroupId": "main_task_group-03-01",
       "number": 92,
       "title": "P課題92",
-      "description": "讓姬崎莉波的親密度Lv達到{threshold}吧",
-      "homeDescription": "讓姬崎莉波的親密度Lv達到{threshold}吧"
+      "description": "將姬崎莉波的親密度提升至Lv{threshold}吧",
+      "homeDescription": "將姬崎莉波的親密度提升至Lv{threshold}吧"
     },
     {
       "mainTaskGroupId": "main_task_group-03-01",
@@ -1795,15 +1795,15 @@
       "mainTaskGroupId": "main_task_group-03-01",
       "number": 96,
       "title": "P課題96",
-      "description": "讓競技場的組合綜合實力超過{threshold}吧",
-      "homeDescription": "讓競技場的組合綜合實力超過{threshold}吧"
+      "description": "讓競技場的組合綜合實力達到{threshold}以上吧",
+      "homeDescription": "讓競技場的組合綜合實力達到{threshold}以上吧"
     },
     {
       "mainTaskGroupId": "main_task_group-03-01",
       "number": 97,
       "title": "P課題97",
-      "description": "在競技場上獲得{threshold}以上的得分吧",
-      "homeDescription": "在競技場上獲得{threshold}以上的得分吧"
+      "description": "在競技場中獲得{threshold}以上的得分吧",
+      "homeDescription": "在競技場中獲得{threshold}以上的得分吧"
     },
     {
       "mainTaskGroupId": "main_task_group-03-01",
@@ -1844,8 +1844,8 @@
       "mainTaskGroupId": "main_task_group-04-01",
       "number": 3,
       "title": "P課題04-3",
-      "description": "讓秦谷美鈴的親密度Lv達到{threshold}吧",
-      "homeDescription": "讓秦谷美鈴的親密度Lv達到{threshold}吧"
+      "description": "將秦谷美鈴的親密度提升至Lv{threshold}吧",
+      "homeDescription": "將秦谷美鈴的親密度提升至Lv{threshold}吧"
     },
     {
       "mainTaskGroupId": "main_task_group-04-01",
@@ -1865,8 +1865,8 @@
       "mainTaskGroupId": "main_task_group-04-01",
       "number": 6,
       "title": "P課題04-6",
-      "description": "去獲得{threshold}個成就吧",
-      "homeDescription": "去獲得{threshold}個成就吧"
+      "description": "獲得{threshold}個成就吧",
+      "homeDescription": "獲得{threshold}個成就吧"
     },
     {
       "mainTaskGroupId": "main_task_group-04-01",
@@ -1879,8 +1879,8 @@
       "mainTaskGroupId": "main_task_group-04-01",
       "number": 8,
       "title": "P課題04-8",
-      "description": "讓秦谷美鈴的親密度Lv達到{threshold}吧",
-      "homeDescription": "讓秦谷美鈴的親密度Lv達到{threshold}吧"
+      "description": "將秦谷美鈴的親密度提升至Lv{threshold}吧",
+      "homeDescription": "將秦谷美鈴的親密度提升至Lv{threshold}吧"
     },
     {
       "mainTaskGroupId": "main_task_group-04-01",
@@ -1893,85 +1893,85 @@
       "mainTaskGroupId": "main_task_group-04-01",
       "number": 10,
       "title": "P課題04-10",
-      "description": "讓花海咲季的親密度Lv達到{threshold}吧",
-      "homeDescription": "讓花海咲季的親密度Lv達到{threshold}吧"
+      "description": "將花海咲季的親密度提升至Lv{threshold}吧",
+      "homeDescription": "將花海咲季的親密度提升至Lv{threshold}吧"
     },
     {
       "mainTaskGroupId": "main_task_group-04-01",
       "number": 11,
       "title": "P課題04-11",
-      "description": "讓月村手毬的親密度Lv達到{threshold}吧",
-      "homeDescription": "讓月村手毬的親密度Lv達到{threshold}吧"
+      "description": "將月村手毬的親密度提升至Lv{threshold}吧",
+      "homeDescription": "將月村手毬的親密度提升至Lv{threshold}吧"
     },
     {
       "mainTaskGroupId": "main_task_group-04-01",
       "number": 12,
       "title": "P課題04-12",
-      "description": "讓藤田琴音的親密度Lv達到{threshold}吧",
-      "homeDescription": "讓藤田琴音的親密度Lv達到{threshold}吧"
+      "description": "將藤田琴音的親密度提升至Lv{threshold}吧",
+      "homeDescription": "將藤田琴音的親密度提升至Lv{threshold}吧"
     },
     {
       "mainTaskGroupId": "main_task_group-04-01",
       "number": 13,
       "title": "P課題04-13",
-      "description": "讓有村麻央的親密度Lv達到{threshold}吧",
-      "homeDescription": "讓有村麻央的親密度Lv達到{threshold}吧"
+      "description": "將有村麻央的親密度提升至Lv{threshold}吧",
+      "homeDescription": "將有村麻央的親密度提升至Lv{threshold}吧"
     },
     {
       "mainTaskGroupId": "main_task_group-04-01",
       "number": 14,
       "title": "P課題04-14",
-      "description": "讓葛城莉莉婭的親密度Lv達到{threshold}吧",
-      "homeDescription": "讓葛城莉莉婭的親密度Lv達到{threshold}吧"
+      "description": "將葛城莉莉婭的親密度提升至Lv{threshold}吧",
+      "homeDescription": "將葛城莉莉婭的親密度提升至Lv{threshold}吧"
     },
     {
       "mainTaskGroupId": "main_task_group-04-01",
       "number": 15,
       "title": "P課題04-15",
-      "description": "讓倉本千奈的親密度Lv達到{threshold}吧",
-      "homeDescription": "讓倉本千奈的親密度Lv達到{threshold}吧"
+      "description": "將倉本千奈的親密度提升至Lv{threshold}吧",
+      "homeDescription": "將倉本千奈的親密度提升至Lv{threshold}吧"
     },
     {
       "mainTaskGroupId": "main_task_group-04-01",
       "number": 16,
       "title": "P課題04-16",
-      "description": "讓紫雲清夏的親密度Lv達到{threshold}吧",
-      "homeDescription": "讓紫雲清夏的親密度Lv達到{threshold}吧"
+      "description": "將紫雲清夏的親密度提升至Lv{threshold}吧",
+      "homeDescription": "將紫雲清夏的親密度提升至Lv{threshold}吧"
     },
     {
       "mainTaskGroupId": "main_task_group-04-01",
       "number": 17,
       "title": "P課題04-17",
-      "description": "讓筱澤廣的親密度Lv達到{threshold}吧",
-      "homeDescription": "讓筱澤廣的親密度Lv達到{threshold}吧"
+      "description": "將筱澤廣的親密度提升至Lv{threshold}吧",
+      "homeDescription": "將筱澤廣的親密度提升至Lv{threshold}吧"
     },
     {
       "mainTaskGroupId": "main_task_group-04-01",
       "number": 18,
       "title": "P課題04-18",
-      "description": "讓花海佑芽的親密度Lv達到{threshold}吧",
-      "homeDescription": "讓花海佑芽的親密度Lv達到{threshold}吧"
+      "description": "將花海佑芽的親密度提升至Lv{threshold}吧",
+      "homeDescription": "將花海佑芽的親密度提升至Lv{threshold}吧"
     },
     {
       "mainTaskGroupId": "main_task_group-04-01",
       "number": 19,
       "title": "P課題04-19",
-      "description": "讓姬崎莉波的親密度Lv達到{threshold}吧",
-      "homeDescription": "讓姬崎莉波的親密度Lv達到{threshold}吧"
+      "description": "將姬崎莉波的親密度提升至Lv{threshold}吧",
+      "homeDescription": "將姬崎莉波的親密度提升至Lv{threshold}吧"
     },
     {
       "mainTaskGroupId": "main_task_group-04-01",
       "number": 20,
       "title": "P課題04-20",
-      "description": "讓十王星南的親密度Lv達到{threshold}吧",
-      "homeDescription": "讓十王星南的親密度Lv達到{threshold}吧"
+      "description": "將十王星南的親密度提升至Lv{threshold}吧",
+      "homeDescription": "將十王星南的親密度提升至Lv{threshold}吧"
     },
     {
       "mainTaskGroupId": "main_task_group-04-01",
       "number": 21,
       "title": "P課題04-21",
-      "description": "讓秦谷美鈴的親密度Lv達到{threshold}吧",
-      "homeDescription": "讓秦谷美鈴的親密度Lv達到{threshold}吧"
+      "description": "將秦谷美鈴的親密度提升至Lv{threshold}吧",
+      "homeDescription": "將秦谷美鈴的親密度提升至Lv{threshold}吧"
     },
     {
       "mainTaskGroupId": "main_task_group-04-01",
@@ -2033,43 +2033,43 @@
       "mainTaskGroupId": "main_task_group-04-01",
       "number": 30,
       "title": "P課題04-30",
-      "description": "讓花海咲季透過最終考試並獲得{threshold}次SS以上評價吧",
-      "homeDescription": "讓花海咲季透過最終考試並獲得{threshold}次SS以上評價吧"
+      "description": "讓花海咲季透過最終考試並獲得{threshold}次SS以上的評價吧",
+      "homeDescription": "讓花海咲季透過最終考試並獲得{threshold}次SS以上的評價吧"
     },
     {
       "mainTaskGroupId": "main_task_group-04-01",
       "number": 31,
       "title": "P課題04-31",
-      "description": "讓月村手毬透過最終考試並獲得{threshold}次SS以上評價吧",
-      "homeDescription": "讓月村手毬透過最終考試並獲得{threshold}次SS以上評價吧"
+      "description": "讓月村手毬透過最終考試並獲得{threshold}次SS以上的評價吧",
+      "homeDescription": "讓月村手毬透過最終考試並獲得{threshold}次SS以上的評價吧"
     },
     {
       "mainTaskGroupId": "main_task_group-04-01",
       "number": 32,
       "title": "P課題04-32",
-      "description": "讓藤田琴音透過最終考試並獲得{threshold}次SS以上評價吧",
-      "homeDescription": "讓藤田琴音透過最終考試並獲得{threshold}次SS以上評價吧"
+      "description": "讓藤田琴音透過最終考試並獲得{threshold}次SS以上的評價吧",
+      "homeDescription": "讓藤田琴音透過最終考試並獲得{threshold}次SS以上的評價吧"
     },
     {
       "mainTaskGroupId": "main_task_group-04-01",
       "number": 33,
       "title": "P課題04-33",
-      "description": "讓有村麻央透過最終考試並獲得{threshold}次SS以上評價吧",
-      "homeDescription": "讓有村麻央透過最終考試並獲得{threshold}次SS以上評價吧"
+      "description": "讓有村麻央透過最終考試並獲得{threshold}次SS以上的評價吧",
+      "homeDescription": "讓有村麻央透過最終考試並獲得{threshold}次SS以上的評價吧"
     },
     {
       "mainTaskGroupId": "main_task_group-04-01",
       "number": 34,
       "title": "P課題04-34",
-      "description": "讓葛城莉莉婭透過最終考試並獲得{threshold}次SS以上評價吧",
-      "homeDescription": "讓葛城莉莉婭透過最終考試並獲得{threshold}次SS以上評價吧"
+      "description": "讓葛城莉莉婭透過最終考試並獲得{threshold}次SS以上的評價吧",
+      "homeDescription": "讓葛城莉莉婭透過最終考試並獲得{threshold}次SS以上的評價吧"
     },
     {
       "mainTaskGroupId": "main_task_group-04-01",
       "number": 35,
       "title": "P課題04-35",
-      "description": "讓倉本千奈透過最終考試並獲得{threshold}次SS以上評價吧",
-      "homeDescription": "讓倉本千奈透過最終考試並獲得{threshold}次SS以上評價吧"
+      "description": "讓倉本千奈透過最終考試並獲得{threshold}次SS以上的評價吧",
+      "homeDescription": "讓倉本千奈透過最終考試並獲得{threshold}次SS以上的評價吧"
     },
     {
       "mainTaskGroupId": "main_task_group-04-01",
@@ -2082,50 +2082,50 @@
       "mainTaskGroupId": "main_task_group-04-01",
       "number": 37,
       "title": "P課題04-37",
-      "description": "去獲得{threshold}個成就吧",
-      "homeDescription": "去獲得{threshold}個成就吧"
+      "description": "獲得{threshold}個成就吧",
+      "homeDescription": "獲得{threshold}個成就吧"
     },
     {
       "mainTaskGroupId": "main_task_group-04-01",
       "number": 38,
       "title": "P課題04-38",
-      "description": "讓紫雲清夏透過最終考試並獲得{threshold}次SS以上評價吧",
-      "homeDescription": "讓紫雲清夏透過最終考試並獲得{threshold}次SS以上評價吧"
+      "description": "讓紫雲清夏透過最終考試並獲得{threshold}次SS以上的評價吧",
+      "homeDescription": "讓紫雲清夏透過最終考試並獲得{threshold}次SS以上的評價吧"
     },
     {
       "mainTaskGroupId": "main_task_group-04-01",
       "number": 39,
       "title": "P課題04-39",
-      "description": "讓筱澤廣透過最終考試並獲得{threshold}次SS以上評價吧",
-      "homeDescription": "讓筱澤廣透過最終考試並獲得{threshold}次SS以上評價吧"
+      "description": "讓筱澤廣透過最終考試並獲得{threshold}次SS以上的評價吧",
+      "homeDescription": "讓筱澤廣透過最終考試並獲得{threshold}次SS以上的評價吧"
     },
     {
       "mainTaskGroupId": "main_task_group-04-01",
       "number": 40,
       "title": "P課題04-40",
-      "description": "讓花海佑芽透過最終考試並獲得{threshold}次SS以上評價吧",
-      "homeDescription": "讓花海佑芽透過最終考試並獲得{threshold}次SS以上評價吧"
+      "description": "讓花海佑芽透過最終考試並獲得{threshold}次SS以上的評價吧",
+      "homeDescription": "讓花海佑芽透過最終考試並獲得{threshold}次SS以上的評價吧"
     },
     {
       "mainTaskGroupId": "main_task_group-04-01",
       "number": 41,
       "title": "P課題04-41",
-      "description": "讓姬崎莉波透過最終考試並獲得{threshold}次SS以上評價吧",
-      "homeDescription": "讓姬崎莉波透過最終考試並獲得{threshold}次SS以上評價吧"
+      "description": "讓姬崎莉波透過最終考試並獲得{threshold}次SS以上的評價吧",
+      "homeDescription": "讓姬崎莉波透過最終考試並獲得{threshold}次SS以上的評價吧"
     },
     {
       "mainTaskGroupId": "main_task_group-04-01",
       "number": 42,
       "title": "P課題04-42",
-      "description": "讓十王星南透過最終考試並獲得{threshold}次SS以上評價吧",
-      "homeDescription": "讓十王星南透過最終考試並獲得{threshold}次SS以上評價吧"
+      "description": "讓十王星南透過最終考試並獲得{threshold}次SS以上的評價吧",
+      "homeDescription": "讓十王星南透過最終考試並獲得{threshold}次SS以上的評價吧"
     },
     {
       "mainTaskGroupId": "main_task_group-04-01",
       "number": 43,
       "title": "P課題04-43",
-      "description": "讓秦谷美鈴透過最終考試並獲得{threshold}次SS以上評價吧",
-      "homeDescription": "讓秦谷美鈴透過最終考試並獲得{threshold}次SS以上評價吧"
+      "description": "讓秦谷美鈴透過最終考試並獲得{threshold}次SS以上的評價吧",
+      "homeDescription": "讓秦谷美鈴透過最終考試並獲得{threshold}次SS以上的評價吧"
     },
     {
       "mainTaskGroupId": "main_task_group-04-01",
