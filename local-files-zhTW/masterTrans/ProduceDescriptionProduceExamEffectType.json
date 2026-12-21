@@ -87,8 +87,8 @@
     },
     {
       "type": "ProduceExamEffectType_ExamStaminaRecoverFix",
-      "name": "體力恢復",
-      "swapName": "體力恢復"
+      "name": "體力回覆",
+      "swapName": "體力回覆"
     },
     {
       "type": "ProduceExamEffectType_ExamLessonFix",
@@ -187,8 +187,8 @@
     },
     {
       "type": "ProduceExamEffectType_ExamStaminaRecoverAdd",
-      "name": "體力恢復效果增加",
-      "swapName": "體力恢復效果增加"
+      "name": "體力回覆效果增加",
+      "swapName": "體力回覆效果增加"
     },
     {
       "type": "ProduceExamEffectType_ExamStaminaReduceChange",
@@ -222,8 +222,8 @@
     },
     {
       "type": "ProduceExamEffectType_ExamStaminaRecoverRestriction",
-      "name": "體力恢復無效",
-      "swapName": "體力恢復無效"
+      "name": "體力回覆無效",
+      "swapName": "體力回覆無效"
     },
     {
       "type": "ProduceExamEffectType_ExamStaminaConsumptionDownAdd",
@@ -307,8 +307,8 @@
     },
     {
       "type": "ProduceExamEffectType_ExamDebuffRecover",
-      "name": "下降狀態恢復",
-      "swapName": "下降狀態恢復"
+      "name": "下降狀態回覆",
+      "swapName": "下降狀態回覆"
     },
     {
       "type": "ProduceExamEffectType_ExamReviewReduce",

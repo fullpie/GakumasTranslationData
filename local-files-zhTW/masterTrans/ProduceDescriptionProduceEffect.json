@@ -159,7 +159,7 @@
     },
     {
       "type": "ProduceEffectType_ProducePointAddition",
-      "name": "P點數獲得"
+      "name": "獲得P點數"
     },
     {
       "type": "ProduceEffectType_ProducePointGetDisable",
@@ -175,11 +175,11 @@
     },
     {
       "type": "ProduceEffectType_ProduceReward",
-      "name": "獲得報酬"
+      "name": "獲得獎勵"
     },
     {
       "type": "ProduceEffectType_ProduceRewardSet",
-      "name": "獲得報酬"
+      "name": "獲得獎勵"
     },
     {
       "type": "ProduceEffectType_AuditionParameterBonusMultiple",
@@ -187,23 +187,23 @@
     },
     {
       "type": "ProduceEffectType_LessonSpChangeRatePermilAddition",
-      "name": "SP訓練發生機率增加"
+      "name": "SP訓練發生率增加"
     },
     {
       "type": "ProduceEffectType_LessonVocalSpChangeRatePermilAddition",
-      "name": "歌唱SP訓練發生機率增加"
+      "name": "歌唱SP訓練發生率增加"
     },
     {
       "type": "ProduceEffectType_LessonDanceSpChangeRatePermilAddition",
-      "name": "舞蹈SP訓練發生機率增加"
+      "name": "舞蹈SP訓練發生率增加"
     },
     {
       "type": "ProduceEffectType_LessonVisualSpChangeRatePermilAddition",
-      "name": "視覺SP訓練發生機率增加"
+      "name": "視覺SP訓練發生率增加"
     },
     {
       "type": "ProduceEffectType_LessonSpChangeRatePermilDown",
-      "name": "SP訓練發生機率減少"
+      "name": "SP訓練發生率減少"
     },
     {
       "type": "ProduceEffectType_ExamStatusEnchant",
@@ -211,11 +211,11 @@
     },
     {
       "type": "ProduceEffectType_LessonPresentProduceCardRewardCountUp",
-      "name": "訓練報酬中技能卡選項增加"
+      "name": "訓練獎勵中技能卡選項增加"
     },
     {
       "type": "ProduceEffectType_LessonPresentProduceCardRewardCountDown",
-      "name": "訓練報酬中技能卡選項減少"
+      "name": "訓練獎勵中技能卡選項減少"
     },
     {
       "type": "ProduceEffectType_ShopPriceDiscountMultiple",
@@ -271,7 +271,7 @@
     },
     {
       "type": "ProduceEffectType_LessonPresentProducePointUp",
-      "name": "訓練報酬的P點數獲得量增加"
+      "name": "訓練獎勵的P點數獲得量增加"
     },
     {
       "type": "ProduceEffectType_SupportCardProduceCardUpgradeProbabilityUp",
@@ -347,7 +347,7 @@
     },
     {
       "type": "ProduceEffectType_ProduceCardExcludeCountUp",
-      "name": "除去技能卡"
+      "name": "移除技能卡"
     },
     {
       "type": "ProduceEffectType_AuditionNpcWeaken",
@@ -359,7 +359,7 @@
     },
     {
       "type": "ProduceEffectType_StarAddition",
-      "name": "星耀值獲得"
+      "name": "獲得星耀值"
     },
     {
       "type": "ProduceEffectType_ProduceCardChangeSelect",

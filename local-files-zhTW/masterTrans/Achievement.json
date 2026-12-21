@@ -2108,32 +2108,32 @@
     {
       "id": "achieve-i_card-jsna-2-000-01",
       "name": "王者的出場",
-      "description": "【一番星】十王星南的培育中透過最終考試"
+      "description": "【啟明星】十王星南的培育中透過最終考試"
     },
     {
       "id": "achieve-i_card-jsna-2-000-02",
-      "name": "一番星",
-      "description": "【一番星】十王星南的特訓階段提升至{threshold}級"
+      "name": "啟明星",
+      "description": "【啟明星】十王星南的特訓階段提升至{threshold}級"
     },
     {
       "id": "achieve-i_card-jsna-2-000-03",
       "name": "引領眾人的星",
-      "description": "【一番星】十王星南的培育中獲得{threshold}次A+以上的評價"
+      "description": "【啟明星】十王星南的培育中獲得{threshold}次A+以上的評價"
     },
     {
       "id": "achieve-i_card-jsna-2-000-04",
-      "name": "一番星 +",
-      "description": "【一番星】十王星南的特訓階段提升至{threshold}級"
+      "name": "啟明星 +",
+      "description": "【啟明星】十王星南的特訓階段提升至{threshold}級"
     },
     {
       "id": "achieve-i_card-jsna-2-000-05",
-      "name": "一番星 ++",
-      "description": "【一番星】十王星南的特訓階段提升至{threshold}級"
+      "name": "啟明星 ++",
+      "description": "【啟明星】十王星南的特訓階段提升至{threshold}級"
     },
     {
       "id": "achieve-i_card-jsna-2-000-06",
-      "name": "一番星 +++",
-      "description": "【一番星】十王星南的特訓階段提升至{threshold}級"
+      "name": "啟明星 +++",
+      "description": "【啟明星】十王星南的特訓階段提升至{threshold}級"
     },
     {
       "id": "achieve-i_card-jsna-3-000-01",
@@ -4123,7 +4123,7 @@
     {
       "id": "achieve-o_014",
       "name": "冠軍",
-      "description": "在競技場中獲得第一名"
+      "description": "在競技場中獲得第1名"
     },
     {
       "id": "achieve-o_015",
@@ -4327,7 +4327,7 @@
     },
     {
       "id": "achieve-p_common-027",
-      "name": "培養才華的人",
+      "name": "培育才華的人",
       "description": "以SS+以上得分透過{threshold}次最終考試"
     },
     {
@@ -4438,7 +4438,7 @@
     {
       "id": "achieve-p_idol-amao-014",
       "name": "可愛與帥氣",
-      "description": "將有村麻央的視覺能力值培養至1000以上並完成培育"
+      "description": "將有村麻央的視覺能力值培育至1000以上並完成培育"
     },
     {
       "id": "achieve-p_idol-amao-015",
@@ -4453,7 +4453,7 @@
     {
       "id": "achieve-p_idol-amao-017",
       "name": "有村麻央大師",
-      "description": "在有村麻央的定期公演『初』難易度：Master下獲得最終考試第一名"
+      "description": "在有村麻央的定期公演『初』難易度：Master下獲得最終考試第1名"
     },
     {
       "id": "achieve-p_idol-amao-018",
@@ -4673,7 +4673,7 @@
     {
       "id": "achieve-p_idol-atbm-014",
       "name": "一切都是頂級",
-      "description": "將雨夜燕的舞蹈能力值培養至1000以上並完成培育"
+      "description": "將雨夜燕的舞蹈能力值培育至1000以上並完成培育"
     },
     {
       "id": "achieve-p_idol-atbm-015",
@@ -4688,7 +4688,7 @@
     {
       "id": "achieve-p_idol-atbm-017",
       "name": "雨夜燕大師",
-      "description": "在雨夜燕的定期公演『初』難易度：Master下獲得最終考試第一名"
+      "description": "在雨夜燕的定期公演『初』難易度：Master下獲得最終考試第1名"
     },
     {
       "id": "achieve-p_idol-atbm-018",
@@ -5173,7 +5173,7 @@
     {
       "id": "achieve-p_idol-fktn-014",
       "name": "輕快的步伐",
-      "description": "將藤田琴音的舞蹈能力值培養至1000以上並完成培育"
+      "description": "將藤田琴音的舞蹈能力值培育至1000以上並完成培育"
     },
     {
       "id": "achieve-p_idol-fktn-015",
@@ -5188,7 +5188,7 @@
     {
       "id": "achieve-p_idol-fktn-017",
       "name": "藤田琴音大師",
-      "description": "在藤田琴音的定期公演『初』難易度：Master下獲得最終考試第一名"
+      "description": "在藤田琴音的定期公演『初』難易度：Master下獲得最終考試第1名"
     },
     {
       "id": "achieve-p_idol-fktn-018",
@@ -5398,7 +5398,7 @@
     {
       "id": "achieve-p_idol-hkne-014",
       "name": "身為女僕，也是偶像",
-      "description": "將冰渡香名江的視覺能力值培養至1000以上並完成培育"
+      "description": "將冰渡香名江的視覺能力值培育至1000以上並完成培育"
     },
     {
       "id": "achieve-p_idol-hkne-015",
@@ -5413,7 +5413,7 @@
     {
       "id": "achieve-p_idol-hkne-017",
       "name": "冰渡香名江大師",
-      "description": "在冰渡香名江的定期公演『初』難易度：Master下獲得最終考試第一名"
+      "description": "在冰渡香名江的定期公演『初』難易度：Master下獲得最終考試第1名"
     },
     {
       "id": "achieve-p_idol-hkne-018",
@@ -5613,7 +5613,7 @@
     {
       "id": "achieve-p_idol-hmsz-014",
       "name": "在巔峰之處",
-      "description": "將秦谷美鈴的歌唱能力值培養至1000以上並完成培育 "
+      "description": "將秦谷美鈴的歌唱能力值培育至1000以上並完成培育 "
     },
     {
       "id": "achieve-p_idol-hmsz-015",
@@ -5628,7 +5628,7 @@
     {
       "id": "achieve-p_idol-hmsz-017",
       "name": "秦谷美鈴大師",
-      "description": "在秦谷美鈴的定期公演『初』難易度：Master下獲得最終考試第一名"
+      "description": "在秦谷美鈴的定期公演『初』難易度：Master下獲得最終考試第1名"
     },
     {
       "id": "achieve-p_idol-hmsz-018",
@@ -5843,7 +5843,7 @@
     {
       "id": "achieve-p_idol-hrnm-014",
       "name": "溫柔的笑容",
-      "description": "將姬崎莉波的視覺能力值培養至1000以上並完成培育"
+      "description": "將姬崎莉波的視覺能力值培育至1000以上並完成培育"
     },
     {
       "id": "achieve-p_idol-hrnm-015",
@@ -5858,7 +5858,7 @@
     {
       "id": "achieve-p_idol-hrnm-017",
       "name": "姬崎莉波大師",
-      "description": "在姬崎莉波的定期公演『初』難易度：Master下獲得最終考試第一名"
+      "description": "在姬崎莉波的定期公演『初』難易度：Master下獲得最終考試第1名"
     },
     {
       "id": "achieve-p_idol-hrnm-018",
@@ -6078,7 +6078,7 @@
     {
       "id": "achieve-p_idol-hski-014",
       "name": "全能型",
-      "description": "將花海咲季的視覺能力值培養至900以上並完成培育"
+      "description": "將花海咲季的視覺能力值培育至900以上並完成培育"
     },
     {
       "id": "achieve-p_idol-hski-015",
@@ -6093,7 +6093,7 @@
     {
       "id": "achieve-p_idol-hski-017",
       "name": "花海咲季大師",
-      "description": "在花海咲季的定期公演『初』難易度：Master下獲得最終考試第一名"
+      "description": "在花海咲季的定期公演『初』難易度：Master下獲得最終考試第1名"
     },
     {
       "id": "achieve-p_idol-hski-018",
@@ -6313,7 +6313,7 @@
     {
       "id": "achieve-p_idol-hume-014",
       "name": "穩步前進",
-      "description": "將花海佑芽的舞蹈能力值培養至1000以上並完成培育"
+      "description": "將花海佑芽的舞蹈能力值培育至1000以上並完成培育"
     },
     {
       "id": "achieve-p_idol-hume-015",
@@ -6328,7 +6328,7 @@
     {
       "id": "achieve-p_idol-hume-017",
       "name": "花海佑芽大師",
-      "description": "在花海佑芽的定期公演『初』難易度：Master下獲得最終考試第一名"
+      "description": "在花海佑芽的定期公演『初』難易度：Master下獲得最終考試第1名"
     },
     {
       "id": "achieve-p_idol-hume-018",
@@ -6543,7 +6543,7 @@
     {
       "id": "achieve-p_idol-jsna-014",
       "name": "完美無缺",
-      "description": "將十王星南的視覺能力值培養至900以上並完成培育"
+      "description": "將十王星南的視覺能力值培育至900以上並完成培育"
     },
     {
       "id": "achieve-p_idol-jsna-015",
@@ -6558,11 +6558,11 @@
     {
       "id": "achieve-p_idol-jsna-017",
       "name": "十王星南大師",
-      "description": "在十王星南的定期公演『初』難易度：Master下獲得最終考試第一名"
+      "description": "在十王星南的定期公演『初』難易度：Master下獲得最終考試第1名"
     },
     {
       "id": "achieve-p_idol-jsna-018",
-      "name": "值得培養的光芒",
+      "name": "值得培育的光芒",
       "description": "在培育中選擇{threshold}次特別指導"
     },
     {
@@ -6778,7 +6778,7 @@
     {
       "id": "achieve-p_idol-kcna-014",
       "name": "雖然不行但還在努力",
-      "description": "將倉本千奈的舞蹈能力值培養至1000以上並完成培育"
+      "description": "將倉本千奈的舞蹈能力值培育至1000以上並完成培育"
     },
     {
       "id": "achieve-p_idol-kcna-015",
@@ -6793,7 +6793,7 @@
     {
       "id": "achieve-p_idol-kcna-017",
       "name": "倉本千奈大師",
-      "description": "在倉本千奈的定期公演『初』難易度：Master下獲得最終考試第一名"
+      "description": "在倉本千奈的定期公演『初』難易度：Master下獲得最終考試第1名"
     },
     {
       "id": "achieve-p_idol-kcna-018",
@@ -7008,7 +7008,7 @@
     {
       "id": "achieve-p_idol-kllj-014",
       "name": "帶來歡樂的喜悅",
-      "description": "將葛城莉莉婭的視覺能力值培養至1000以上並完成培育"
+      "description": "將葛城莉莉婭的視覺能力值培育至1000以上並完成培育"
     },
     {
       "id": "achieve-p_idol-kllj-015",
@@ -7023,7 +7023,7 @@
     {
       "id": "achieve-p_idol-kllj-017",
       "name": "葛城莉莉婭大師",
-      "description": "在葛城莉莉婭的定期公演『初』難易度：Master下獲得最終考試第一名"
+      "description": "在葛城莉莉婭的定期公演『初』難易度：Master下獲得最終考試第1名"
     },
     {
       "id": "achieve-p_idol-kllj-018",
@@ -7238,7 +7238,7 @@
     {
       "id": "achieve-p_idol-shro-014",
       "name": "神秘女孩",
-      "description": "將筱澤廣的歌唱能力值培養至1000以上並完成培育"
+      "description": "將筱澤廣的歌唱能力值培育至1000以上並完成培育"
     },
     {
       "id": "achieve-p_idol-shro-015",
@@ -7253,7 +7253,7 @@
     {
       "id": "achieve-p_idol-shro-017",
       "name": "筱澤廣大師",
-      "description": "在筱澤廣的定期公演『初』難易度：Master下獲得最終考試第一名"
+      "description": "在筱澤廣的定期公演『初』難易度：Master下獲得最終考試第1名"
     },
     {
       "id": "achieve-p_idol-shro-018",
@@ -7473,7 +7473,7 @@
     {
       "id": "achieve-p_idol-ssmk-014",
       "name": "邁向未來的步伐",
-      "description": "將紫雲清夏的舞蹈能力值培養至1000以上並完成培育"
+      "description": "將紫雲清夏的舞蹈能力值培育至1000以上並完成培育"
     },
     {
       "id": "achieve-p_idol-ssmk-015",
@@ -7488,7 +7488,7 @@
     {
       "id": "achieve-p_idol-ssmk-017",
       "name": "紫雲清夏大師",
-      "description": "在紫雲清夏的定期公演『初』難易度：Master下獲得最終考試第一名"
+      "description": "在紫雲清夏的定期公演『初』難易度：Master下獲得最終考試第1名"
     },
     {
       "id": "achieve-p_idol-ssmk-018",
@@ -7703,7 +7703,7 @@
     {
       "id": "achieve-p_idol-ttmr-014",
       "name": "歌姬",
-      "description": "將月村手毬的歌唱能力值培養至1000以上並完成培育"
+      "description": "將月村手毬的歌唱能力值培育至1000以上並完成培育"
     },
     {
       "id": "achieve-p_idol-ttmr-015",
@@ -7718,7 +7718,7 @@
     {
       "id": "achieve-p_idol-ttmr-017",
       "name": "月村手毬大師",
-      "description": "在月村手毬的定期公演『初』難易度：Master下獲得最終考試第一名"
+      "description": "在月村手毬的定期公演『初』難易度：Master下獲得最終考試第1名"
     },
     {
       "id": "achieve-p_idol-ttmr-018",

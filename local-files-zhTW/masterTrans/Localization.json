@@ -31,11 +31,11 @@
     },
     {
       "id": "card.sort.research_event_consumption_item_bonus",
-      "description": "活動獎勵"
+      "description": "活動加成"
     },
     {
       "id": "card.sort.story_event_point_bonus",
-      "description": "活動獎勵"
+      "description": "活動加成"
     },
     {
       "id": "common.story_event_point",
@@ -55,7 +55,7 @@
     },
     {
       "id": "exchange.complete.confirm",
-      "description": "已完成兌換"
+      "description": "已兌換"
     },
     {
       "id": "grade_mission.top.button.idol.disabled",
@@ -67,11 +67,11 @@
     },
     {
       "id": "high_score_event.event_info.caution_exam_effect",
-      "description": "在遊玩部分方案的偶像時，出現的技能卡、P道具、P飲料與通常培育時相同。\n※在培育「Hatsuboshi IDOL FESTIVAL」的「選拔考試」中，不會出現活動P道具與常規P道具。"
+      "description": "※在遊玩部分方案的偶像時，出現的技能卡、P道具、P飲料與通常培育時相同\n※在培育「Hatsuboshi IDOL FESTIVAL」的「選拔考試」中，不會出現活動P道具與常規P道具"
     },
     {
       "id": "high_score_event.event_info.caution_plan",
-      "description": "在遊玩部分方案的偶像時，出現的技能卡、P道具、P飲料與通常培育時相同。\n※在培育「Hatsuboshi IDOL FESTIVAL」的「選拔考試」中，不會出現活動P道具與常規P道具。"
+      "description": "※在遊玩部分方案的偶像時，出現的技能卡、P道具、P飲料與通常培育時相同\n※在培育「Hatsuboshi IDOL FESTIVAL」的「選拔考試」中，不會出現活動P道具與常規P道具"
     },
     {
       "id": "high_score_event.top.adv.title_label",
@@ -187,7 +187,7 @@
     },
     {
       "id": "produce_prepare.top.event_icon.high_score_rush.description",
-      "description": "在培育的報酬中可以獲得星之閃耀"
+      "description": "在培育的獎勵中可以獲得星之閃耀"
     },
     {
       "id": "produce_prepare.top.event_icon.high_score_rush.title",
@@ -203,7 +203,7 @@
     },
     {
       "id": "produce.card.rarity.legend",
-      "description": "Legend"
+      "description": "傳奇"
     },
     {
       "id": "produce.hif.audition.qualify.audition_final.title",
