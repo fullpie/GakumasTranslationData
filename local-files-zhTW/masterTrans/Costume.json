@@ -221,6 +221,11 @@
       "description": "【Unbalance】有村麻央的才能開花第4階段 獲得"
     },
     {
+      "id": "amao-cstm-0196",
+      "name": "軟絨家居服",
+      "description": "購買軟絨家居服（有村麻央）"
+    },
+    {
       "id": "amao-othr-0002",
       "name": "溫泉泳裝",
       "description": "購買溫泉泳裝（有村麻央）"
@@ -404,6 +409,11 @@
       "id": "atbm-cstm-0185",
       "name": "Unbalance",
       "description": "【Unbalance】雨夜燕的才能開花第4階段 獲得"
+    },
+    {
+      "id": "atbm-cstm-0196",
+      "name": "軟絨家居服",
+      "description": "購買軟絨家居服（雨夜燕）"
     },
     {
       "id": "atbm-othr-0002",
@@ -601,6 +611,16 @@
       "description": "【世界第一可愛的我】'26ENDLESS DANCE 藤田琴音 獲得"
     },
     {
+      "id": "fktn-cstm-0136",
+      "name": "荊棘之路",
+      "description": "【荊棘之路】藤田琴音 獲得"
+    },
+    {
+      "id": "fktn-cstm-0137",
+      "name": "荊棘之路",
+      "description": "【荊棘之路】藤田琴音的才能開花第4階段 獲得"
+    },
+    {
       "id": "fktn-cstm-0138",
       "name": "GO MY WAY!!",
       "description": "【GO MY WAY!!】藤田琴音 獲得"
@@ -624,6 +644,11 @@
       "id": "fktn-cstm-0181",
       "name": "Agitato",
       "description": "【世界第一可愛的我】'26小惡魔 藤田琴音 獲得"
+    },
+    {
+      "id": "fktn-cstm-0196",
+      "name": "軟絨家居服",
+      "description": "購買軟絨家居服（藤田琴音）"
     },
     {
       "id": "fktn-othr-0002",
@@ -684,6 +709,11 @@
       "id": "hkne-cstm-0111",
       "name": "水手服泳裝",
       "description": "購買水手服泳裝（冰渡香名江）"
+    },
+    {
+      "id": "hkne-cstm-0196",
+      "name": "軟絨家居服",
+      "description": "購買軟絨家居服（冰渡香名江）"
     },
     {
       "id": "hkne-othr-0002",
@@ -909,6 +939,11 @@
       "id": "hmsz-cstm-0181",
       "name": "Agitato",
       "description": "【月之龜】'26小惡魔 秦谷美鈴 獲得"
+    },
+    {
+      "id": "hmsz-cstm-0196",
+      "name": "軟絨家居服",
+      "description": "購買軟絨家居服（秦谷美鈴）"
     },
     {
       "id": "hmsz-othr-0002",
@@ -1141,6 +1176,11 @@
       "description": "【clumsy trick】'26小惡魔 姬崎莉波 獲得"
     },
     {
+      "id": "hrnm-cstm-0196",
+      "name": "軟絨家居服",
+      "description": "購買軟絨家居服（姬崎莉波）"
+    },
+    {
       "id": "hrnm-othr-0000",
       "name": "溫泉浴巾",
       "description": "無法入手"
@@ -1371,6 +1411,11 @@
       "description": "【Agitato】花海咲季的才能開花第4階段 獲得"
     },
     {
+      "id": "hski-cstm-0196",
+      "name": "軟絨家居服",
+      "description": "購買軟絨家居服（花海咲季）"
+    },
+    {
       "id": "hski-othr-0002",
       "name": "溫泉泳裝",
       "description": "購買溫泉泳裝（花海咲季）"
@@ -1556,6 +1601,16 @@
       "description": "【ENDLESS DANCE】花海佑芽的才能開花第4階段 獲得"
     },
     {
+      "id": "hume-cstm-0136",
+      "name": "荊棘之路",
+      "description": "【荊棘之路】花海佑芽 獲得"
+    },
+    {
+      "id": "hume-cstm-0137",
+      "name": "荊棘之路",
+      "description": "【荊棘之路】花海佑芽的才能開花第4階段 獲得"
+    },
+    {
       "id": "hume-cstm-0138",
       "name": "GO MY WAY!!",
       "description": "【GO MY WAY!!】花海佑芽 獲得"
@@ -1579,6 +1634,11 @@
       "id": "hume-cstm-0181",
       "name": "Agitato",
       "description": "【Agitato】花海佑芽 獲得"
+    },
+    {
+      "id": "hume-cstm-0196",
+      "name": "軟絨家居服",
+      "description": "購買軟絨家居服（花海佑芽）"
     },
     {
       "id": "hume-othr-0000",
@@ -1809,6 +1869,11 @@
       "id": "jsna-cstm-0181",
       "name": "Agitato",
       "description": "【小小的野心】'26小惡魔 十王星南 獲得"
+    },
+    {
+      "id": "jsna-cstm-0196",
+      "name": "軟絨家居服",
+      "description": "購買軟絨家居服（十王星南）"
     },
     {
       "id": "jsna-othr-0002",
@@ -2046,6 +2111,11 @@
       "description": "【Wonder Scale】'26小惡魔 倉本千奈 獲得"
     },
     {
+      "id": "kcna-cstm-0196",
+      "name": "軟絨家居服",
+      "description": "購買軟絨家居服（倉本千奈）"
+    },
+    {
       "id": "kcna-othr-0002",
       "name": "歡迎來到初星溫泉",
       "description": "【歡迎來到初星溫泉】倉本千奈 獲得"
@@ -2279,6 +2349,11 @@
       "id": "kllj-cstm-0180",
       "name": "Agitato",
       "description": "【Agitato】葛城莉莉婭的才能開花第4階段 獲得"
+    },
+    {
+      "id": "kllj-cstm-0196",
+      "name": "軟絨家居服",
+      "description": "購買軟絨家居服（葛城莉莉婭）"
     },
     {
       "id": "kllj-othr-0002",
@@ -2546,6 +2621,11 @@
       "description": "【光景】'26小惡魔 筱澤廣 獲得"
     },
     {
+      "id": "shro-cstm-0196",
+      "name": "軟絨家居服",
+      "description": "購買軟絨家居服（筱澤廣）"
+    },
+    {
       "id": "shro-othr-0002",
       "name": "溫泉泳裝",
       "description": "購買溫泉泳裝（筱澤廣）"
@@ -2759,6 +2839,11 @@
       "id": "ssmk-cstm-0181",
       "name": "Agitato",
       "description": "【Tame-Lie-One-Step】'26小惡魔 紫雲清夏 獲得"
+    },
+    {
+      "id": "ssmk-cstm-0196",
+      "name": "軟絨家居服",
+      "description": "購買軟絨家居服（紫雲清夏）"
     },
     {
       "id": "ssmk-othr-0002",
@@ -3004,6 +3089,11 @@
       "id": "ttmr-cstm-0181",
       "name": "Agitato",
       "description": "【Luna say maybe】'26小惡魔 月村手毬 獲得"
+    },
+    {
+      "id": "ttmr-cstm-0196",
+      "name": "軟絨家居服",
+      "description": "購買軟絨家居服（月村手毬）"
     },
     {
       "id": "ttmr-othr-0002",

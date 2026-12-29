@@ -18,6 +18,12 @@
       "acquisitionRouteDescription": ""
     },
     {
+      "id": "item_gacha-coin-continuous-003",
+      "name": "TVCM放映紀念隨心抽硬幣",
+      "description": "可以在TVCM放映紀念隨心抽中使用的硬幣",
+      "acquisitionRouteDescription": "TVCM放映紀念登入獎勵、TVCM放映紀念硬幣扭蛋等方式"
+    },
+    {
       "id": "item-coin-box-gasha-event-001",
       "name": "海豹仔",
       "description": "可以在活動扭蛋中使用的道具",
@@ -450,6 +456,12 @@
       "acquisitionRouteDescription": "培育等方式"
     },
     {
+      "id": "item-gacha-coin-tvcm-001",
+      "name": "TVCM放映紀念硬幣",
+      "description": "可以在TVCM放映紀念硬幣扭蛋中使用的道具",
+      "acquisitionRouteDescription": "培育等方式"
+    },
+    {
       "id": "item-gacha-selection-ticket-007-stepup-skin",
       "name": "附贈技能卡皮膚的SSR P偶像必得扭蛋票據兌換券",
       "description": "可以在票據兌換所中兌換附贈技能卡皮膚的培育用偶像的必得扭蛋票據的券",
@@ -490,6 +502,12 @@
       "name": "Story of Re;IRIS放映紀念兌換券",
       "description": "收集20張後，可以在道具兌換所中兌換培育用偶像或支援卡的票據",
       "acquisitionRouteDescription": "Story of Re;IRIS放映紀念SSR1.5倍自選PICK UP扭蛋"
+    },
+    {
+      "id": "item-gasha_200limit-exchange-03",
+      "name": "新春紀念兌換券",
+      "description": "收集20張後，可以在道具兌換所中兌換培育用偶像或支援卡的票據",
+      "acquisitionRouteDescription": "新春紀念！SSR1.5倍！組合限定自選PICK UP扭蛋"
     },
     {
       "id": "item-gasha-ticket-ssr-fix-seasons-2511-001",
@@ -612,6 +630,12 @@
       "acquisitionRouteDescription": ""
     },
     {
+      "id": "item-gashaticket-new-wednesday-26-1230-1",
+      "name": "學馬星期三扭蛋票據",
+      "description": "可以在學馬星期三扭蛋中使用的票據",
+      "acquisitionRouteDescription": ""
+    },
+    {
       "id": "item-gashaticket-ssr-fix_1",
       "name": "SSR必得扭蛋票據",
       "description": "可以在SSR必得扭蛋中使用的票據",
@@ -627,6 +651,12 @@
       "id": "item-gashaticket-ssr-fix_10-hoten",
       "name": "SSR10連扭蛋票據",
       "description": "可以在入學紀念48小時限定SSR必得10連扭蛋中使用的道具",
+      "acquisitionRouteDescription": ""
+    },
+    {
+      "id": "item-gashaticket-ssr-fix_13",
+      "name": "新春紀念SSR必得扭蛋票據",
+      "description": "可以在新春紀念SSR必得扭蛋中使用的票據",
       "acquisitionRouteDescription": ""
     },
     {
@@ -678,6 +708,12 @@
       "acquisitionRouteDescription": ""
     },
     {
+      "id": "item-gashaticket-ssr-idol-livetour-fix_1",
+      "name": "巡演限定 SSR P偶像必得扭蛋票據",
+      "description": "可以在巡演限定 SSR P偶像必得扭蛋中使用的票據",
+      "acquisitionRouteDescription": ""
+    },
+    {
       "id": "item-gashaticket-ssr-idol-season-fix_4",
       "name": "季節限定 SSR P偶像必得扭蛋票據",
       "description": "可以在季節限定 SSR P偶像必得扭蛋中使用的票據",
@@ -693,6 +729,12 @@
       "id": "item-gashaticket-ssr-support-fix-nia-1",
       "name": "N.I.A挑戰SSR 支援卡必得扭蛋票據",
       "description": "可以在N.I.A挑戰SSR 支援卡必得扭蛋中使用的票據",
+      "acquisitionRouteDescription": ""
+    },
+    {
+      "id": "item-gashaticket-ssr-support-livetour-fix_1",
+      "name": "巡演限定 SSR 支援卡必得扭蛋票據",
+      "description": "可以在巡演限定 SSR 支援卡必得扭蛋中使用的票據",
       "acquisitionRouteDescription": ""
     },
     {
@@ -1140,6 +1182,12 @@
       "acquisitionRouteDescription": "培育等方式"
     },
     {
+      "id": "item-medal-story-event-032",
+      "name": "邀約抽獎券",
+      "description": "可以在活動兌換所中兌換各式獎勵的道具",
+      "acquisitionRouteDescription": "培育等方式"
+    },
+    {
       "id": "item-medal-tour-event-001",
       "name": "大阪巡演獎章",
       "description": "可以在活動兌換所中兌換各式獎勵的道具",
@@ -1376,6 +1424,12 @@
     {
       "id": "item-piece-idol_fktn-3-016",
       "name": "[全力以赴！]藤田琴音的碎片",
+      "description": "可以在培育用偶像的才能開花以及解鎖中使用的道具",
+      "acquisitionRouteDescription": "扭蛋等方式"
+    },
+    {
+      "id": "item-piece-idol_fktn-3-018",
+      "name": "[荊棘之路]藤田琴音的碎片",
       "description": "可以在培育用偶像的才能開花以及解鎖中使用的道具",
       "acquisitionRouteDescription": "扭蛋等方式"
     },
@@ -1712,6 +1766,12 @@
     {
       "id": "item-piece-idol_hume-3-018",
       "name": "[GO MY WAY!!]花海佑芽的碎片",
+      "description": "可以在培育用偶像的才能開花以及解鎖中使用的道具",
+      "acquisitionRouteDescription": "扭蛋等方式"
+    },
+    {
+      "id": "item-piece-idol_hume-3-020",
+      "name": "[荊棘之路]花海佑芽的碎片",
       "description": "可以在培育用偶像的才能開花以及解鎖中使用的道具",
       "acquisitionRouteDescription": "扭蛋等方式"
     },

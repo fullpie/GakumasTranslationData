@@ -170,6 +170,12 @@
       "content": "書道、歷史（日本史）、讀書"
     },
     {
+      "characterId": "atbm",
+      "type": "CharacterDetailType_Introduction",
+      "order": 15,
+      "content": "初星学園的學生會副會長，實力位居全校第二。\n自尊心強，對自己和他人都很嚴格，卻很會照顧人。\n公開宣稱自己是「啟明星」十王星南的勁敵。"
+    },
+    {
       "characterId": "fktn",
       "type": "CharacterDetailType_Grade",
       "order": 1,
@@ -749,7 +755,7 @@
       "characterId": "jsna",
       "type": "CharacterDetailType_Introduction",
       "order": 14,
-      "content": "初星学園的學生會長，去年的“啟明星”。\n被譽為“學園第一偶像”，深受眾多學生愛戴。"
+      "content": "初星学園的學生會長，去年的「啟明星」。\n被譽為“學園第一偶像”，深受眾多學生愛戴。"
     },
     {
       "characterId": "kcna",

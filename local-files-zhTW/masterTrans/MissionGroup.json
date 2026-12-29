@@ -1130,6 +1130,10 @@
       "name": "故事活動任務014"
     },
     {
+      "id": "mission-group-story-event-032",
+      "name": "故事活動任務015"
+    },
+    {
       "id": "mission-group-tour-event-001",
       "name": "巡演活動任務001"
     },
@@ -1216,6 +1220,10 @@
     {
       "id": "panel_mission-event-012-group_2",
       "name": "拼圖任務組2"
+    },
+    {
+      "id": "panel_mission-event-014-group_1",
+      "name": "拼圖任務組1"
     },
     {
       "id": "panel_mission-event-niv-group_1",

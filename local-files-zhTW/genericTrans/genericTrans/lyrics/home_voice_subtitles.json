@@ -16401,6 +16401,190 @@
     {
       "voiceAssetId": "sud_vo_system_ttmr_produce_schedule-47",
       "text": "製作人你也會繼續跟上我吧？"
+    },
+    {
+      "voiceAssetId": "sud_vo_system_amao-cstm-0196_01",
+      "text": "口袋也做成了心形，真可愛呢。"
+    },
+    {
+      "voiceAssetId": "sud_vo_system_amao-cstm-0196_02",
+      "text": "小兔子，我也適合嗎？"
+    },
+    {
+      "voiceAssetId": "sud_vo_system_atbm-cstm-0196_01",
+      "text": "那個，這件家居服手感很好啊。"
+    },
+    {
+      "voiceAssetId": "sud_vo_system_atbm-cstm-0196_02",
+      "text": "這種我穿也不是不行吧。"
+    },
+    {
+      "voiceAssetId": "sud_vo_system_cidol-fktn-3-018_home_cmmn-01",
+      "text": "今天也能對我施展魔法嗎？"
+    },
+    {
+      "voiceAssetId": "sud_vo_system_cidol-fktn-3-018_home_cmmn-02",
+      "text": "哎呀，我都傳達了這麼多，為什麼就是傳達不到呢～"
+    },
+    {
+      "voiceAssetId": "sud_vo_system_cidol-fktn-3-018_home_cmmn-03",
+      "text": "以後的便當也請期待哦！"
+    },
+    {
+      "voiceAssetId": "sud_vo_system_cidol-fktn-3-018_produce_schedule-01",
+      "text": "因為你的魔法，現在的我才會在這裡哦！"
+    },
+    {
+      "voiceAssetId": "sud_vo_system_cidol-fktn-3-018_produce_schedule-02",
+      "text": "你對我做過的所有事，我都記得哦！"
+    },
+    {
+      "voiceAssetId": "sud_vo_system_cidol-fktn-3-018_produce_schedule-03",
+      "text": "今後我也會繼續傳達的！我特大號的感謝！"
+    },
+    {
+      "voiceAssetId": "sud_vo_system_cidol-fktn-3-018_produce_schedule-04",
+      "text": "我會讓你承認的！全都是你的功勞！"
+    },
+    {
+      "voiceAssetId": "sud_vo_system_cidol-hume-3-020_home_cmmn-01",
+      "text": "我要前進啦。向著那一天，我所向往的前方！"
+    },
+    {
+      "voiceAssetId": "sud_vo_system_cidol-hume-3-020_home_cmmn-02",
+      "text": "我實現的夢想絕不會褪色！絕對！"
+    },
+    {
+      "voiceAssetId": "sud_vo_system_cidol-hume-3-020_home_cmmn-03",
+      "text": "偶像的演唱會，我們再一起去看吧！"
+    },
+    {
+      "voiceAssetId": "sud_vo_system_cidol-hume-3-020_produce_schedule-01",
+      "text": "想贏的人越來越多，好興奮！"
+    },
+    {
+      "voiceAssetId": "sud_vo_system_cidol-hume-3-020_produce_schedule-02",
+      "text": "還有很多東西要學，感覺還能繼續成長！"
+    },
+    {
+      "voiceAssetId": "sud_vo_system_cidol-hume-3-020_produce_schedule-03",
+      "text": "能唱那首歌，忍不住偷笑呢！"
+    },
+    {
+      "voiceAssetId": "sud_vo_system_cidol-hume-3-020_produce_schedule-04",
+      "text": "能在現場看演唱會，太感動了！"
+    },
+    {
+      "voiceAssetId": "sud_vo_system_fktn-cstm-0136_01",
+      "text": "拼布啦、蕾絲啦，都是讓人心動的設計！"
+    },
+    {
+      "voiceAssetId": "sud_vo_system_fktn-cstm-0136_02",
+      "text": "我會拿出我個人史上最大級別的可愛！"
+    },
+    {
+      "voiceAssetId": "sud_vo_system_fktn-cstm-0196_01",
+      "text": "是可愛又軟乎乎的兔兔小琴音哦"
+    },
+    {
+      "voiceAssetId": "sud_vo_system_fktn-cstm-0196_02",
+      "text": "輕飄飄的，可愛得讓人想緊緊抱住對吧？"
+    },
+    {
+      "voiceAssetId": "sud_vo_system_hkne-cstm-0196_01",
+      "text": "還連兔子的耳朵和尾巴都戴上了呢。"
+    },
+    {
+      "voiceAssetId": "sud_vo_system_hkne-cstm-0196_02",
+      "text": "和將軍大人穿著同款的衣服睡覺，感覺能做個好夢。"
+    },
+    {
+      "voiceAssetId": "sud_vo_system_hmsz-cstm-0196_01",
+      "text": "輕飄飄、蓬蓬鬆鬆的，穿起來非常舒服。"
+    },
+    {
+      "voiceAssetId": "sud_vo_system_hmsz-cstm-0196_02",
+      "text": "呵呵呵\n感覺馬上就能睡著了。"
+    },
+    {
+      "voiceAssetId": "sud_vo_system_hrnm-cstm-0196_01",
+      "text": "襪子和胸前也綴著小兔子的絨毛貼飾，很可愛吧？"
+    },
+    {
+      "voiceAssetId": "sud_vo_system_hrnm-cstm-0196_02",
+      "text": "你喜歡這種家居服嗎？"
+    },
+    {
+      "voiceAssetId": "sud_vo_system_hski-cstm-0196_01",
+      "text": "穿起來也舒服，正適合可愛的我呢！"
+    },
+    {
+      "voiceAssetId": "sud_vo_system_hski-cstm-0196_02",
+      "text": "感冒也得可愛點才行呢。因為我是偶像嘛！"
+    },
+    {
+      "voiceAssetId": "sud_vo_system_hume-cstm-0136_01",
+      "text": "這套休閒又能盡情活動的服裝，很有我的風格！"
+    },
+    {
+      "voiceAssetId": "sud_vo_system_hume-cstm-0136_02",
+      "text": "我會為大家獻上能量全開的舞臺哦～！"
+    },
+    {
+      "voiceAssetId": "sud_vo_system_hume-cstm-0196_01",
+      "text": "誒嘿嘿～，是輕飄飄的小兔子哦～！"
+    },
+    {
+      "voiceAssetId": "sud_vo_system_hume-cstm-0196_02",
+      "text": "我啊，想和大家一起辦睡衣派對！"
+    },
+    {
+      "voiceAssetId": "sud_vo_system_jsna-cstm-0196_01",
+      "text": "這樣的衣服我不常穿，不過，適合我嗎？"
+    },
+    {
+      "voiceAssetId": "sud_vo_system_jsna-cstm-0196_02",
+      "text": "睡衣派對好像也很有趣呢！"
+    },
+    {
+      "voiceAssetId": "sud_vo_system_kcna-cstm-0196_01",
+      "text": "長著大大的耳朵，還帶著尾巴\n是可愛的小兔子哇！"
+    },
+    {
+      "voiceAssetId": "sud_vo_system_kcna-cstm-0196_02",
+      "text": "哈哈？\n我變成千奈蹦了哇。"
+    },
+    {
+      "voiceAssetId": "sud_vo_system_kllj-cstm-0196_01",
+      "text": "小兔子家居服。輕飄飄的，非常可愛。"
+    },
+    {
+      "voiceAssetId": "sud_vo_system_kllj-cstm-0196_02",
+      "text": "我想穿著可愛的家居服辦一場鑑賞會試試看！"
+    },
+    {
+      "voiceAssetId": "sud_vo_system_shro-cstm-0196_01",
+      "text": "是隻軟乎乎毛茸茸的小兔子哦"
+    },
+    {
+      "voiceAssetId": "sud_vo_system_shro-cstm-0196_02",
+      "text": "輕飄飄的我，要緊緊抱一下試試。"
+    },
+    {
+      "voiceAssetId": "sud_vo_system_ssmk-cstm-0196_01",
+      "text": "就是那種想讓女孩穿上的家居服的感覺吧？"
+    },
+    {
+      "voiceAssetId": "sud_vo_system_ssmk-cstm-0196_02",
+      "text": "正適合在家約會吧～！"
+    },
+    {
+      "voiceAssetId": "sud_vo_system_ttmr-cstm-0196_01",
+      "text": "輕飄飄又毛茸茸的，讓人想一直摸下去。"
+    },
+    {
+      "voiceAssetId": "sud_vo_system_ttmr-cstm-0196_02",
+      "text": "保暖很重要，這種東西也挺不錯的呢。"
     }
   ]
 }
